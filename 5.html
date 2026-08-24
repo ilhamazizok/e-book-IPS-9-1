@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 5: Konsep & Perkembangan Globalisasi | IPS Kelas IX</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        h1, h2, h3, h4, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-text {
+            background: linear-gradient(to right, #fcd34d, #f59e0b, #fcd34d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 4s linear infinite;
+        }
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+        .luxury-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(251, 191, 36, 0.15);
+            transition: all 0.3s ease;
+        }
+        .luxury-card:hover {
+            border-color: rgba(251, 191, 36, 0.4);
+        }
+        .btn-gold {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+        }
+        .btn-outline {
+            border: 1px solid rgba(251, 191, 36, 0.5);
+            color: #fbbf24;
+            transition: all 0.3s ease;
+        }
+        .btn-outline:hover {
+            background: rgba(251, 191, 36, 0.1);
+        }
+        /* Table Styles */
+        .luxury-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .luxury-table th, .luxury-table td {
+            border: 1px solid rgba(251, 191, 36, 0.2);
+            padding: 12px;
+            text-align: left;
+        }
+        .luxury-table th {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: #fbbf24;
+            font-weight: 600;
+        }
+        .luxury-table tr:nth-child(even) {
+            background-color: rgba(15, 23, 42, 0.3);
+        }
+        /* Print Styles */
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; color: black !important; }
+            .luxury-card { background: white !important; border: 1px solid #ccc !important; color: black !important; box-shadow: none !important; backdrop-filter: none !important; }
+            h1, h2, h3, h4, .gold-text { color: black !important; -webkit-text-fill-color: black !important; background: none !important; }
+            a { text-decoration: none; color: black !important; }
+            input, textarea, select { border: 1px solid #999 !important; background: white !important; color: black !important; }
+            .luxury-table th, .luxury-table td { border: 1px solid #000 !important; color: black !important; }
+            .luxury-table th { background-color: #f0f0f0 !important; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-amber-500/20 no-print">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-amber-400 hover:text-amber-300 font-medium flex items-center gap-2 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Daftar Isi
+            </a>
+            <span class="text-slate-300 font-semibold text-sm hidden md:block">IPS Kelas IX Semester 1 | MTsN 10 Agam</span>
+            <a href="6.html" class="text-amber-400 hover:text-amber-300 font-medium flex items-center gap-2 transition">
+                Pertemuan 6
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="container mx-auto px-4 md:px-6 py-12 max-w-5xl">
+        
+        <!-- HEADER MATERI -->
+        <header class="text-center mb-12">
+            <div class="inline-block px-4 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold tracking-widest uppercase mb-4">
+                🌐 — Pertemuan Lima —
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 serif">Konsep & Perkembangan Globalisasi</h1>
+            <p class="text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
+                Memahami esensi globalisasi sebagai proses integrasi internasional yang memengaruhi seluruh aspek kehidupan manusia. Materi ini menelusuri definisi, ciri, tahap perkembangan, dan teori-teori globalisasi dari perspektif sosiologis.
+            </p>
+            <div class="mt-6 flex justify-center items-center gap-4 text-sm text-slate-500">
+                <span class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                    Ilham Aziz, S.Pd.
+                </span>
+                <span>|</span>
+                <span>MTsN 10 Agam</span>
+            </div>
+        </header>
+
+        <!-- KONTEN PEMBELAJARAN -->
+        <div class="space-y-8">
+            
+            <!-- Bagian A: Pengertian Globalisasi -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">A</span>
+                    Pengertian Globalisasi
+                </h2>
+                <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                    Globalisasi berasal dari kata <em>global</em> (universal) dan <em>ization</em> (proses). Secara harfiah, globalisasi adalah proses masuknya ke ruang global atau proses menjadi global. Globalisasi merupakan proses integrasi internasional yang terjadi karena pertukaran pandangan dunia, produk, pemikiran, dan aspek-aspek kebudayaan lainnya.
+                </p>
+                
+                <h3 class="text-lg font-semibold text-white mb-4">📚 Perspektif Para Ahli</h3>
+                <div class="overflow-x-auto">
+                    <table class="luxury-table rounded-lg mb-6">
+                        <thead>
+                            <tr>
+                                <th class="rounded-tl-lg">Tokoh</th>
+                                <th>Definisi / Konsep Kunci</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300 text-sm font-light">
+                            <tr>
+                                <td class="font-semibold text-amber-400">Emmanuel Ritcher</td>
+                                <td>Globalisasi adalah jaringan kerja global yang secara bersamaan menyatukan masyarakat-masyarakat yang sebelumnya terpisah.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Malcolm Waters</td>
+                                <td>Globalisasi adalah suatu proses sosial yang berakibat bahwa pembatasan geografis sebagai kondisi bagi organisasi sosial menjadi kurang penting.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Selo Soemardjan</td>
+                                <td>Globalisasi adalah proses terbentuknya sistem organisasi dan komunikasi antar masyarakat di seluruh dunia untuk mengikuti sistem nilai yang sama.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Thomas L. Friedman</td>
+                                <td>Globalisasi adalah integrasi ekonomi, politik, dan budaya yang membuat dunia semakin terhubung dan saling bergantung (<em>the world is flat</em>).</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400 rounded-bl-lg">Anthony Giddens</td>
+                                <td>Globalisasi adalah intensifikasi hubungan sosial secara mondial yang menghubungkan tempat-tempat jauh sehingga peristiwa lokal dipengaruhi oleh kejadian jauh.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-slate-800/80 border-l-4 border-amber-500 p-4 rounded-r-lg">
+                    <p class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-1">📌 Kesimpulan Definisi</p>
+                    <p class="text-slate-200 italic">Globalisasi adalah proses integrasi dan interdependensi antarnegara dan antarmanusia di seluruh dunia dalam bidang ekonomi, politik, sosial, budaya, dan teknologi, yang menghilangkan batas-batas geografis.</p>
+                </div>
+            </section>
+
+            <!-- Bagian B: Ciri & Aspek Globalisasi -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">B</span>
+                    Ciri & Aspek Globalisasi
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <!-- Ciri-Ciri -->
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/30">
+                        <h3 class="text-lg font-bold text-amber-400 mb-3 flex items-center gap-2">
+                            🔍 Ciri-Ciri Globalisasi
+                        </h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-amber-500">1.</span><span><strong class="text-white">Perubahan Ruang & Waktu</strong> — Komunikasi dan transportasi semakin cepat.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">2.</span><span><strong class="text-white">Ketergantungan Ekonomi</strong> — Pasar global terintegrasi.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">3.</span><span><strong class="text-white">Pertukaran Budaya</strong> — Budaya lokal dan global saling memengaruhi.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">4.</span><span><strong class="text-white">Masalah Bersama</strong> — Isu global seperti perubahan iklim, pandemi.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">5.</span><span><strong class="text-white">Mobilitas Tinggi</strong> — Perpindahan orang, barang, dan modal semakin mudah.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">6.</span><span><strong class="text-white">Revolusi Digital</strong> — Internet dan teknologi informasi mendominasi.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Aspek-Aspek -->
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/30">
+                        <h3 class="text-lg font-bold text-amber-400 mb-3 flex items-center gap-2">
+                            🌍 Aspek-Aspek Globalisasi
+                        </h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-amber-500">1.</span><span><strong class="text-white">Ekonomi</strong> — Perdagangan bebas, MNC, pasar modal global.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">2.</span><span><strong class="text-white">Politik</strong> — Organisasi internasional (PBB, ASEAN, WTO).</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">3.</span><span><strong class="text-white">Sosial Budaya</strong> — Pertukaran budaya, gaya hidup global.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">4.</span><span><strong class="text-white">IPTEK</strong> — Revolusi industri 4.0, AI, bioteknologi.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">5.</span><span><strong class="text-white">Lingkungan</strong> — Isu perubahan iklim global.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">6.</span><span><strong class="text-white">Hukum</strong> — Hukum internasional dan HAM universal.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tabel Perbandingan -->
+                <h3 class="text-lg font-semibold text-white mb-3">📊 Perbandingan Era Pra-Globalisasi & Era Globalisasi</h3>
+                <div class="overflow-x-auto">
+                    <table class="luxury-table rounded-lg">
+                        <thead>
+                            <tr>
+                                <th class="rounded-tl-lg">Aspek</th>
+                                <th>Era Pra-Globalisasi</th>
+                                <th>Era Globalisasi</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300 text-sm font-light">
+                            <tr>
+                                <td class="font-semibold text-amber-400">Komunikasi</td>
+                                <td>Surat, telegram, telepon kabel</td>
+                                <td>Email, WhatsApp, Zoom, media sosial</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Transportasi</td>
+                                <td>Kapal layar, kereta api uap</td>
+                                <td>Pesawat jet, kapal kargo raksasa, kereta cepat</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Perdagangan</td>
+                                <td>Barter, pasar lokal</td>
+                                <td>E-commerce, marketplace global, cryptocurrency</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Budaya</td>
+                                <td>Terisolasi, lokal</td>
+                                <td>K-Pop, Hollywood, Netflix, TikTok global</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Politik</td>
+                                <td>Nasionalisme ketat</td>
+                                <td>Kerja sama regional dan global (ASEAN, G20)</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400 rounded-bl-lg">Teknologi</td>
+                                <td>Mesin uap, listrik dasar</td>
+                                <td>AI, IoT, blockchain, satelit, 5G</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Bagian C: Perkembangan & Teori Globalisasi -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8 border-amber-500/30 bg-amber-500/5">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">C</span>
+                    Perkembangan & Teori Globalisasi
+                </h2>
+
+                <!-- Tahap Perkembangan -->
+                <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/50 ring-1 ring-amber-500/30 mb-6">
+                    <h4 class="text-amber-400 font-bold mb-3 flex items-center gap-2">📈 Tahap Perkembangan Globalisasi</h4>
+                    <p class="text-sm text-slate-300 font-light mb-4">Globalisasi telah mengalami perkembangan dalam empat tahap utama:</p>
+                    <div class="grid md:grid-cols-4 gap-3">
+                        <div class="bg-slate-800 p-3 rounded-lg border border-amber-500/20">
+                            <div class="text-amber-400 font-bold text-xs mb-1">TAHAP 1</div>
+                            <p class="text-white text-sm font-semibold">1400-1800</p>
+                            <p class="text-xs text-slate-400 mt-1">Era penjelajahan, kolonialisme, perdagangan rempah.</p>
+                        </div>
+                        <div class="bg-slate-800 p-3 rounded-lg border border-amber-500/20">
+                            <div class="text-amber-400 font-bold text-xs mb-1">TAHAP 2</div>
+                            <p class="text-white text-sm font-semibold">1800-1900</p>
+                            <p class="text-xs text-slate-400 mt-1">Revolusi industri, imperialisme, telegraf, kereta api.</p>
+                        </div>
+                        <div class="bg-slate-800 p-3 rounded-lg border border-amber-500/20">
+                            <div class="text-amber-400 font-bold text-xs mb-1">TAHAP 3</div>
+                            <p class="text-white text-sm font-semibold">1900-1990</p>
+                            <p class="text-xs text-slate-400 mt-1">Perang dunia, PBB, perang dingin, awal internet.</p>
+                        </div>
+                        <div class="bg-slate-800 p-3 rounded-lg border border-amber-500/20">
+                            <div class="text-amber-400 font-bold text-xs mb-1">TAHAP 4</div>
+                            <p class="text-white text-sm font-semibold">1990-Sekarang</p>
+                            <p class="text-xs text-slate-400 mt-1">Revolusi digital, WTO, e-commerce, AI, media sosial.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teori-Teori -->
+                <h4 class="text-lg font-semibold text-white mb-4">🧭 Tiga Aliran Teori Globalisasi</h4>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🌐 Hyperglobalist</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Globalisasi adalah fenomena baru yang mengubah dunia secara fundamental. Negara bangsa akan kehilangan relevansinya.</p>
+                        <p class="text-xs text-amber-300/80 italic">Tokoh: Kenichi Ohmae, Guy Standing.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">❓ Skeptis</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Globalisasi bukan fenomena baru, hanya kelanjutan dari internasionalisasi sebelumnya. Negara bangsa masih dominan.</p>
+                        <p class="text-xs text-amber-300/80 italic">Tokoh: Paul Hirst, Grahame Thompson.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/50 ring-1 ring-amber-500/30">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🔄 Transformasionis</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Globalisasi adalah kekuatan sentral yang mengubah masyarakat modern, tetapi hasilnya tidak pasti dan kompleks.</p>
+                        <p class="text-xs text-amber-300/80 italic">Tokoh: Anthony Giddens, David Held.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bagian D: Studi Kasus Kontekstual -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">D</span>
+                    Studi Kasus Kontekstual
+                </h2>
+                <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-700 mb-4">
+                    <h3 class="text-lg font-bold text-white mb-3">📍 Fenomena: Globalisasi di Nagari Agam</h3>
+                    <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">
+                        Kabupaten Agam, sebagai bagian dari masyarakat Minangkabau, tidak luput dari pengaruh globalisasi. Berbagai aspek kehidupan masyarakat nagari telah mengalami transformasi signifikan akibat integrasi dengan dunia global.
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <p class="text-amber-400 font-semibold mb-1">✅ Bukti Globalisasi di Agam:</p>
+                            <ul class="list-disc list-inside text-slate-300 space-y-1 font-light">
+                                <li>Remaja Agam mengikuti tren K-Pop dan fashion Korea.</li>
+                                <li>Pedagang pasar menerima pembayaran via QRIS dan PayPal.</li>
+                                <li>Wisatawan mancanegara berkunjung ke Danau Maninjau.</li>
+                                <li>Siswa MTs belajar bahasa Inggris dan Jepang.</li>
+                                <li>Kuliner lokal (rendang, dendeng) diekspor ke luar negeri.</li>
+                                <li>Media sosial (TikTok, Instagram) menjadi bagian kehidupan sehari-hari.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="text-amber-400 font-semibold mb-1">⚠️ Tantangan Globalisasi:</p>
+                            <ul class="list-disc list-inside text-slate-300 space-y-1 font-light">
+                                <li>Generasi muda kurang fasih berbahasa Minang.</li>
+                                <li>Gaya hidup konsumtif meniru budaya asing.</li>
+                                <li>Ancaman judi online dan konten negatif.</li>
+                                <li>Konflik antara nilai adat dan nilai global.</li>
+                                <li>Kesenjangan digital antara kota dan nagari terpencil.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-amber-500/10 border border-amber-500/30 p-4 rounded-lg">
+                    <p class="text-amber-300 text-sm font-light italic">
+                        💡 <strong>Refleksi:</strong> Masyarakat Agam harus mampu menjadi <strong>"glocal citizen"</strong> — berpikir global tetapi bertindak lokal. Prinsip <em>"Alam Takambang Jadi Guru"</em> dan <em>"Adat Basandi Syarak, Syarak Basandi Kitabullah"</em> (ABS-SBK) tetap menjadi filter utama dalam menyaring pengaruh globalisasi.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Bagian E: Referensi -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-4 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">E</span>
+                    Referensi Pendukung
+                </h2>
+                <ul class="space-y-3 text-slate-300 text-sm font-light">
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Friedman, Thomas L. (2005). <em>The World Is Flat: A Brief History of the Twenty-First Century</em>. New York: Farrar, Straus and Giroux.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Giddens, Anthony. (2000). <em>Runaway World: How Globalization Is Reshaping Our Lives</em>. London: Routledge.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Held, David, et al. (1999). <em>Global Transformations: Politics, Economics and Culture</em>. Stanford: Stanford University Press.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Soemardjan, Selo. (1964). <em>Setangkai Bunga Sosiologi</em>. Jakarta: Fakultas Ekonomi UI.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Kemendikbud. (2021). <em>Buku Siswa Ilmu Pengetahuan Sosial Kelas IX</em>. Jakarta: Kementerian Pendidikan dan Kebudayaan RI.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- KATA KUNCI & QUOTE -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8 text-center">
+                <h3 class="text-lg font-bold text-white mb-4 uppercase tracking-widest">◆ Kata Kunci Pertemuan Ini</h3>
+                <div class="flex flex-wrap justify-center gap-2 mb-8">
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Globalisasi</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Integrasi</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Interdependensi</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Hyperglobalist</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Skeptis</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Transformasionis</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Glocal</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Digital</span>
+                </div>
+                <div class="max-w-2xl mx-auto border-t border-amber-500/20 pt-6">
+                    <p class="text-2xl md:text-3xl serif text-amber-400 mb-3 leading-relaxed" dir="rtl">
+                        يَا أَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوٓا
+                    </p>
+                    <p class="text-slate-300 italic font-light">
+                        "Wahai manusia! Sungguh, Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal."
+                    </p>
+                    <p class="text-amber-500/60 text-sm mt-2 font-semibold">— QS. Al-Hujurat [49]: 13</p>
+                    <p class="text-slate-400 text-xs mt-3 font-light italic">Ayat ini menegaskan bahwa keberagaman bangsa dan suku adalah sunnatullah untuk saling mengenal dan berinteraksi — esensi dari globalisasi yang positif.</p>
+                </div>
+            </section>
+
+            <!-- UJI FORMATIF -->
+            <section id="uji-formatif" class="luxury-card rounded-2xl p-6 md:p-8 border-amber-500/40 bg-amber-500/5">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-white serif mb-2">📝 Uji Formatif Pertemuan 5</h2>
+                    <p class="text-slate-400 text-sm">Evaluasi Pemahaman Konsep & Perkembangan Globalisasi</p>
+                    <div class="flex justify-center gap-4 mt-3 text-xs text-amber-400 font-semibold">
+                        <span>📋 Bagian A: Pilihan Ganda (10 soal, 10 poin/soal)</span>
+                        <span>|</span>
+                        <span>✍️ Bagian B: Essay (5 soal, 20 poin/soal)</span>
+                    </div>
+                </div>
+
+                <form id="quizForm" class="space-y-8">
+                    <!-- Identitas -->
+                    <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-700">
+                        <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">📋 Identitas Siswa</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Nama Lengkap *</label>
+                                <input type="text" id="nama" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">No. Absen / NIS *</label>
+                                <input type="text" id="nis" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Tanggal Ujian</label>
+                                <input type="date" id="tanggal" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Kelas</label>
+                                    <select id="kelas" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                                        <option>IX-A</option>
+                                        <option>IX-B</option>
+                                        <option>IX-C</option>
+                                        <option>IX-D</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Semester</label>
+                                    <input type="text" value="1 (Satu)" readonly class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-2 text-slate-400 cursor-not-allowed">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian A: Pilihan Ganda -->
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-400 mb-6 serif border-b border-amber-500/20 pb-2">📋 Bagian A: Pilihan Ganda</h3>
+                        <div class="space-y-6" id="mc-questions">
+                            <!-- Q1 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 1.</span> Menurut Thomas L. Friedman, globalisasi adalah integrasi ekonomi, politik, dan budaya yang membuat dunia semakin terhubung. Konsep ini dikenal dengan istilah...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. The world is round</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. The world is flat</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. The world is global</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. The world is connected</span></label>
+                                </div>
+                            </div>
+                            <!-- Q2 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 2.</span> Menurut Anthony Giddens, globalisasi adalah intensifikasi hubungan sosial secara mondial yang menghubungkan tempat-tempat jauh. Konsep ini menekankan pada...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Integrasi ekonomi global</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Hubungan sosial yang melampaui batas geografis</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Dominasi negara-negara Barat</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Penyebaran teknologi informasi</span></label>
+                                </div>
+                            </div>
+                            <!-- Q3 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 3.</span> Tahap perkembangan globalisasi yang ditandai dengan revolusi industri, imperialisme, dan penemuan telegraf terjadi pada periode...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. 1400-1800</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. 1800-1900</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. 1900-1990</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. 1990-sekarang</span></label>
+                                </div>
+                            </div>
+                            <!-- Q4 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 4.</span> Aliran teori globalisasi yang menyatakan bahwa globalisasi adalah fenomena baru yang mengubah dunia secara fundamental dan negara bangsa akan kehilangan relevansinya disebut...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Hyperglobalist</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Skeptis</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Transformasionis</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Marxis</span></label>
+                                </div>
+                            </div>
+                            <!-- Q5 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 5.</span> Aliran teori globalisasi yang menyatakan bahwa globalisasi bukan fenomena baru, hanya kelanjutan dari internasionalisasi sebelumnya, dan negara bangsa masih dominan disebut...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Hyperglobalist</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Skeptis</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Transformasionis</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Fungsionalis</span></label>
+                                </div>
+                            </div>
+                            <!-- Q6 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 6.</span> Aliran teori globalisasi yang menyatakan bahwa globalisasi adalah kekuatan sentral yang mengubah masyarakat modern, tetapi hasilnya tidak pasti dan kompleks, dikemukakan oleh...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Kenichi Ohmae</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Paul Hirst</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Anthony Giddens & David Held</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Thomas Friedman</span></label>
+                                </div>
+                            </div>
+                            <!-- Q7 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 7.</span> Fenomena remaja Agam yang mengikuti tren K-Pop, fashion Korea, dan menggunakan media sosial merupakan contoh globalisasi di bidang...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Ekonomi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Politik</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Sosial budaya</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Hukum</span></label>
+                                </div>
+                            </div>
+                            <!-- Q8 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 8.</span> Konsep "glocal citizen" dalam konteks globalisasi berarti...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Meniru sepenuhnya gaya hidup global</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Menolak semua pengaruh global</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Berpikir global tetapi bertindak lokal</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Mengisolasi diri dari pergaulan internasional</span></label>
+                                </div>
+                            </div>
+                            <!-- Q9 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 9.</span> Prinsip "Adat Basandi Syarak, Syarak Basandi Kitabullah" (ABS-SBK) dalam masyarakat Minangkabau berfungsi sebagai...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Penghambat globalisasi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Filter dalam menyaring pengaruh globalisasi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Pendorong westernisasi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Alat untuk menolak modernisasi</span></label>
+                                </div>
+                            </div>
+                            <!-- Q10 -->
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 10.</span> QS. Al-Hujurat [49]: 13 menegaskan bahwa keberagaman bangsa dan suku adalah sunnatullah untuk...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Saling bersaing dan berperang</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Saling mengenal dan berinteraksi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Saling mengisolasi diri</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Saling menjajah</span></label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bagian B: Essay -->
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-400 mb-6 serif border-b border-amber-500/20 pb-2">✍️ Bagian B: Essay</h3>
+                        <div class="space-y-6">
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 1.</span> Jelaskan pengertian globalisasi menurut dua ahli yang berbeda! Kemudian, buatlah kesimpulan definisi globalisasi dengan bahasa Anda sendiri!</p>
+                                <textarea name="essay1" rows="3" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 2.</span> Sebutkan dan jelaskan empat tahap perkembangan globalisasi! Berikan contoh peristiwa penting pada masing-masing tahap!</p>
+                                <textarea name="essay2" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 3.</span> Jelaskan perbedaan antara tiga aliran teori globalisasi (Hyperglobalist, Skeptis, Transformasionis)! Menurut Anda, teori mana yang paling relevan dengan kondisi saat ini? Jelaskan alasannya!</p>
+                                <textarea name="essay3" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 4.</span> Analisislah dampak globalisasi di bidang sosial budaya terhadap masyarakat Minangkabau! Sebutkan minimal 3 dampak positif dan 3 dampak negatif! Bagaimana cara menyikapi dampak negatif tersebut?</p>
+                                <textarea name="essay4" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 5.</span> Jelaskan konsep "glocal citizen" dan kaitannya dengan prinsip "Adat Basandi Syarak, Syarak Basandi Kitabullah" (ABS-SBK) dalam masyarakat Minangkabau! Berikan contoh konkret bagaimana seorang siswa MTsN 10 Agam dapat menjadi glocal citizen!</p>
+                                <textarea name="essay5" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hasil & Tombol Aksi -->
+                    <div id="hasil-uji" class="bg-slate-900/80 border-2 border-amber-500/50 rounded-xl p-6 md:p-8 text-center space-y-6">
+                        <h3 class="text-2xl font-bold text-white serif">📊 Hasil Uji Formatif</h3>
+                        
+                        <div class="grid md:grid-cols-3 gap-4 max-w-2xl mx-auto">
+                            <div class="bg-slate-800 p-4 rounded-lg">
+                                <p class="text-slate-400 text-xs uppercase tracking-wider mb-1">📋 Pilihan Ganda</p>
+                                <p class="text-3xl font-bold text-amber-400"><span id="skorPG">0</span> <span class="text-lg text-slate-500">/ 100</span></p>
+                            </div>
+                            <div class="bg-slate-800 p-4 rounded-lg">
+                                <p class="text-slate-400 text-xs uppercase tracking-wider mb-1">✍️ Essay</p>
+                                <p class="text-xl font-bold text-amber-400" id="skorEssay">Menunggu Penilaian</p>
+                            </div>
+                            <div class="bg-slate-800 p-4 rounded-lg border border-amber-500/30">
+                                <p class="text-slate-400 text-xs uppercase tracking-wider mb-1">Skor Akhir</p>
+                                <p class="text-2xl font-bold text-white" id="skorAkhir">0</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row gap-3 justify-center no-print">
+                            <button type="button" onclick="hitungNilai()" class="btn-gold text-slate-900 font-bold py-3 px-6 rounded-lg shadow-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                                Kirim Jawaban & Lihat Hasil
+                            </button>
+                            <button type="button" onclick="unduhPDF()" class="btn-outline font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                Unduh PDF Lengkap
+                            </button>
+                            <button type="button" onclick="unduhSkor()" class="btn-outline font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                                Unduh Skor (TXT)
+                            </button>
+                            <button type="button" onclick="kirimEmail()" class="btn-outline font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                Kirim ke Email Guru
+                            </button>
+                            <button type="button" onclick="mulaiUlang()" class="bg-slate-700 hover:bg-slate-600 text-white font-semibold py-3 px-6 rounded-lg transition flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                                Mulai Ulang
+                            </button>
+                        </div>
+                        <p class="text-slate-500 text-xs italic mt-4">* Skor Essay dinilai secara manual oleh guru. Skor Akhir saat ini hanya menampilkan skor Pilihan Ganda.</p>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-800 py-12 mt-12 no-print">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-6 mb-6">
+                <a href="index.html" class="text-slate-400 hover:text-amber-400 transition flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    Daftar Isi Buku
+                </a>
+                <a href="mailto:ilhamaziz1959@gmail.com" class="text-slate-400 hover:text-amber-400 transition flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    Email Penulis
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm">
+                © 2026 Ilham Aziz, S.Pd. — MTsN 10 Agam.<br>
+                Hak Cipta Dilindungi Undang-Undang.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Kunci Jawaban Pilihan Ganda
+        const correctAnswers = {
+            q1: 'B', // The world is flat (Friedman)
+            q2: 'B', // Hubungan sosial melampaui batas geografis (Giddens)
+            q3: 'B', // 1800-1900 (Revolusi industri)
+            q4: 'A', // Hyperglobalist
+            q5: 'B', // Skeptis
+            q6: 'C', // Anthony Giddens & David Held (Transformasionis)
+            q7: 'C', // Sosial budaya
+            q8: 'C', // Berpikir global, bertindak lokal
+            q9: 'B', // Filter menyaring pengaruh globalisasi
+            q10: 'B' // Saling mengenal dan berinteraksi
+        };
+
+        function hitungNilai() {
+            const nama = document.getElementById('nama').value;
+            if (!nama) {
+                alert("Harap isi Nama Lengkap terlebih dahulu!");
+                document.getElementById('nama').focus();
+                return;
+            }
+
+            let skorPG = 0;
+            let allAnswered = true;
+
+            for (let i = 1; i <= 10; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                if (!selected) {
+                    allAnswered = false;
+                } else if (selected.value === correctAnswers[`q${i}`]) {
+                    skorPG += 10;
+                }
+            }
+
+            if (!allAnswered) {
+                if (!confirm("Anda belum menjawab semua soal Pilihan Ganda. Yakin ingin mengirim?")) {
+                    return;
+                }
+            }
+
+            document.getElementById('skorPG').innerText = skorPG;
+            document.getElementById('skorEssay').innerText = "Menunggu Penilaian Guru";
+            document.getElementById('skorAkhir').innerText = skorPG + " (PG) + Essay (Dinilai Guru)";
+            
+            document.getElementById('hasil-uji').scrollIntoView({ behavior: 'smooth' });
+            alert(`Terima kasih, ${nama}! Jawaban Pilihan Ganda berhasil dinilai.\nSkor Anda: ${skorPG}/100.\nJawaban Essay akan dinilai secara manual oleh Bapak Ilham Aziz, S.Pd.`);
+        }
+
+        function unduhPDF() {
+            window.print();
+        }
+
+        function unduhSkor() {
+            const nama = document.getElementById('nama').value || 'Siswa';
+            const nis = document.getElementById('nis').value || '-';
+            const kelas = document.getElementById('kelas').value || '-';
+            const skorPG = document.getElementById('skorPG').innerText;
+            
+            const text = `HASIL UJI FORMATIF - PERTEMUAN 5\n` +
+                         `========================================\n` +
+                         `Mata Pelajaran : IPS Kelas IX Semester 1\n` +
+                         `Materi         : Konsep & Perkembangan Globalisasi\n` +
+                         `Nama           : ${nama}\n` +
+                         `NIS            : ${nis}\n` +
+                         `Kelas          : ${kelas}\n` +
+                         `Tanggal        : ${new Date().toLocaleDateString('id-ID')}\n` +
+                         `----------------------------------------\n` +
+                         `Skor Pilihan Ganda : ${skorPG} / 100\n` +
+                         `Skor Essay         : Menunggu Penilaian Guru\n` +
+                         `========================================\n` +
+                         `Dokumen ini dibuat secara otomatis dari sistem pembelajaran digital MTsN 10 Agam.`;
+            
+            const blob = new Blob([text], { type: 'text/plain' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `Skor_Uji_Formatif_Pertemuan5_${nama.replace(/\s+/g, '_')}.txt`;
+            a.click();
+        }
+
+        function kirimEmail() {
+            const nama = document.getElementById('nama').value || 'Siswa';
+            const nis = document.getElementById('nis').value || '-';
+            const kelas = document.getElementById('kelas').value || '-';
+            const skorPG = document.getElementById('skorPG').innerText;
+            
+            const subject = `Hasil Uji Formatif Pertemuan 5 - ${nama} (${kelas})`;
+            const body = `Yth. Bapak Ilham Aziz, S.Pd.,\n\n` +
+                         `Berikut adalah hasil uji formatif saya:\n` +
+                         `Nama  : ${nama}\n` +
+                         `NIS   : ${nis}\n` +
+                         `Kelas : ${kelas}\n` +
+                         `Skor Pilihan Ganda : ${skorPG}/100\n\n` +
+                         `Jawaban Essay telah saya kerjakan pada lembar uji formatif digital dan siap untuk dinilai.\n\n` +
+                         `Terima kasih.\n` +
+                         `Hormat saya,\n${nama}`;
+            
+            window.location.href = `mailto:ilhamaziz1959@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+
+        function mulaiUlang() {
+            if (confirm("Apakah Anda yakin ingin mengosongkan semua jawaban dan memulai ulang?")) {
+                document.getElementById('quizForm').reset();
+                document.getElementById('skorPG').innerText = "0";
+                document.getElementById('skorEssay').innerText = "Menunggu Penilaian";
+                document.getElementById('skorAkhir').innerText = "0";
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('tanggal').value = today;
+        });
+    </script>
+</body>
+</html>

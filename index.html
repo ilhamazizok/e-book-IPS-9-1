@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPS Kelas IX Semester 1 - Ilham Aziz, S.Pd.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (Luxury) & Montserrat (Modern) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0f172a; /* Slate 900 - Dark Luxury Base */
+            color: #f8fafc;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Efek Teks Emas Mewah */
+        .gold-text {
+            background: linear-gradient(to right, #fcd34d, #f59e0b, #fcd34d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 4s linear infinite;
+        }
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+        /* Kartu Materi dengan Efek Glassmorphism & Hover Mewah */
+        .luxury-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(251, 191, 36, 0.15);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .luxury-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(251, 191, 36, 0.6);
+            box-shadow: 0 15px 35px -10px rgba(251, 191, 36, 0.25);
+        }
+        /* Tombol Emas */
+        .btn-gold {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+        }
+        /* Bayangan 3D untuk Cover Buku */
+        .book-shadow {
+            box-shadow: 25px 25px 60px rgba(0, 0, 0, 0.6), -5px -5px 20px rgba(255, 255, 255, 0.05);
+        }
+        /* Animasi Background Blob */
+        @keyframes blob {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+        }
+        .animate-blob { animation: blob 10s infinite; }
+        .animation-delay-2000 { animation-delay: 2s; }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Decorative Elements -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0 pointer-events-none">
+            <div class="absolute top-[-10%] right-[-5%] w-96 h-96 bg-amber-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob"></div>
+            <div class="absolute bottom-[-10%] left-[-5%] w-96 h-96 bg-yellow-600 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob animation-delay-2000"></div>
+        </div>
+
+        <div class="container mx-auto px-6 z-10 flex flex-col lg:flex-row items-center gap-16 pt-10">
+            <!-- Area Cover Buku -->
+            <div class="w-full lg:w-1/2 flex justify-center">
+                <div class="relative group">
+                    <!-- PANDUAN: GANTI GAMBAR COVER DI SINI. Pastikan file bernama "cover-buku.png" berada di folder yang sama -->
+                    <img src="cover-buku.png" alt="Cover Buku IPS Kelas IX Semester 1" 
+                         class="relative z-10 w-72 md:w-80 lg:w-96 rounded-lg book-shadow transform transition duration-700 group-hover:scale-105 group-hover:-rotate-1 border border-amber-500/20">
+                    <!-- Glow Effect di belakang buku -->
+                    <div class="absolute inset-0 bg-amber-500/10 blur-3xl rounded-full transform scale-90 group-hover:scale-110 transition duration-700"></div>
+                </div>
+            </div>
+
+            <!-- Area Teks Utama -->
+            <div class="w-full lg:w-1/2 text-center lg:text-left">
+                <p class="text-amber-400 font-semibold tracking-[0.25em] uppercase mb-4 text-sm">Buku Ajar Digital Interaktif</p>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                    IPS Kelas IX <br>
+                    <span class="gold-text">Semester 1</span>
+                </h1>
+                <p class="text-slate-300 text-lg md:text-xl mb-8 leading-relaxed max-w-lg mx-auto lg:mx-0 font-light">
+                    Panduan komprehensif dan modern untuk memahami dinamika sosial, ekonomi, dan globalisasi bagi siswa MTs.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-10">
+                    <a href="#daftar-pertemuan" class="btn-gold text-slate-900 font-bold py-3.5 px-8 rounded-full shadow-lg text-center">
+                        Jelajahi Materi
+                    </a>
+                    <a href="mailto:ilhamaziz1959@gmail.com" class="border border-amber-500/40 text-amber-400 hover:bg-amber-500/10 font-medium py-3.5 px-8 rounded-full transition duration-300 text-center">
+                        Hubungi Penulis
+                    </a>
+                </div>
+
+                <div class="border-t border-slate-700/50 pt-8 flex flex-col md:flex-row gap-8 text-sm text-slate-400">
+                    <div>
+                        <span class="block text-amber-500 font-bold uppercase tracking-wider text-xs mb-1">Penulis</span>
+                        Ilham Aziz, S.Pd.
+                    </div>
+                    <div>
+                        <span class="block text-amber-500 font-bold uppercase tracking-wider text-xs mb-1">Institusi</span>
+                        MTsN 10 Agam
+                    </div>
+                    <div>
+                        <span class="block text-amber-500 font-bold uppercase tracking-wider text-xs mb-1">Kontak</span>
+                        ilhamaziz1959@gmail.com
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- AUTHOR SECTION -->
+    <section class="py-20 bg-slate-800/30 border-y border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto luxury-card rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-10">
+                <!-- PANDUAN: GANTI FOTO PENULIS DI SINI. Pastikan file bernama "photo-penulis.png" berada di folder yang sama -->
+                <div class="w-40 h-40 md:w-48 md:h-48 flex-shrink-0 relative">
+                    <img src="photo-penulis.png" alt="Ilham Aziz, S.Pd." 
+                         class="w-full h-full object-cover rounded-full border-4 border-amber-500/30 shadow-2xl">
+                    <div class="absolute inset-0 rounded-full border border-amber-400/50 scale-110 opacity-60"></div>
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3 text-white">Tentang Penulis</h2>
+                    <h3 class="text-xl text-amber-400 mb-4 serif italic">Ilham Aziz, S.Pd.</h3>
+                    <p class="text-slate-300 leading-relaxed mb-4 font-light">
+                        Seorang pendidik berdedikasi di MTsN 10 Agam yang berkomitmen menghadirkan materi Ilmu Pengetahuan Sosial (IPS) dengan pendekatan modern, relevan, dan mudah dipahami. Buku ini dirancang untuk membekali siswa dengan wawasan kritis dalam menghadapi tantangan perubahan sosial dan era globalisasi.
+                    </p>
+                    <p class="text-slate-500 text-sm italic border-l-2 border-amber-500/50 pl-4">
+                        "Pendidikan adalah senjata paling ampuh untuk mengubah dunia, dan literasi adalah kuncinya."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEETINGS / CURRICULUM SECTION -->
+    <section id="daftar-pertemuan" class="py-24 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-amber-400 font-semibold tracking-[0.2em] uppercase text-xs">Struktur Pembelajaran</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-3 mb-6">Daftar Pertemuan</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-amber-400 to-amber-600 mx-auto rounded-full"></div>
+                <p class="text-slate-400 mt-6 max-w-2xl mx-auto font-light">
+                    Klik pada setiap kartu untuk membuka materi pembelajaran di tab baru. Materi disusun secara sistematis dari konsep dasar hingga evaluasi akhir.
+                </p>
+            </div>
+
+            <!-- Grid 16 Pertemuan -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                
+                <!-- Pertemuan 1 -->
+                <a href="1.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 1</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Dinamika Perubahan Sosial</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Pengertian, bentuk, dan contoh perubahan sosial dalam masyarakat.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 2 -->
+                <a href="2.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 2</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Anatomi Perubahan Sosial</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Menganalisis penyebab dan dampak perubahan sosial secara mendalam.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 3 -->
+                <a href="3.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 3</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Esensi Modernisasi</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Memahami konsep dasar, ciri, dan teori modernisasi.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 4 -->
+                <a href="4.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 4</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Indonesia di Era Modern</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Kehidupan masyarakat Indonesia dalam menyambut era modernisasi.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 5 -->
+                <a href="5.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 5</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Globalisasi: Konsep & Evolusi</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Konsep dasar dan perkembangan globalisasi di dunia kontemporer.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 6 -->
+                <a href="6.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 6</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Wajah Globalisasi</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Contoh, dampak, upaya, dan sikap dalam menghadapi globalisasi.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 7 -->
+                <a href="7.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 7</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Kearifan Lokal Nusantara</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Mengenal nilai-nilai luhur dan kearifan lokal masyarakat Nusantara.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 8 -->
+                <a href="8.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 8</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Pelestarian Kearifan Lokal</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Strategi melestarikan kearifan lokal di tengah arus modernisasi.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 9: UTS (Special Styling) -->
+                <a href="9.html" target="_blank" class="luxury-card rounded-xl p-6 block group border-amber-500/60 bg-amber-500/10 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-amber-500 text-slate-900 text-[10px] font-bold px-3 py-1 rounded-bl-lg">EVALUASI</div>
+                    <div class="text-amber-400 font-bold text-xs uppercase tracking-widest mb-2 flex items-center">
+                        <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Pertemuan 9
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-400 mb-3">Ujian Tengah Semester (UTS)</h3>
+                    <p class="text-slate-300 text-sm mb-4 font-light leading-relaxed">Evaluasi komprehensif materi pertemuan 1 s.d. 8.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Mulai Ujian <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 10 -->
+                <a href="10.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 10</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Konsep dan Fungsi Uang</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Sejarah, definisi, syarat, dan fungsi uang dalam perekonomian.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 11 -->
+                <a href="11.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 11</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Lembaga Keuangan</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Peran bank dan lembaga keuangan bukan bank dalam perekonomian.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 12 -->
+                <a href="12.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 12</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Network Society</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Memahami konsep masyarakat jaringan di era digital.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 13 -->
+                <a href="13.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 13</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Interaksi di Dunia Digital</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Penerapan prinsip dan etika interaksi di ruang digital.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 14 -->
+                <a href="14.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 14</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Teknologi & Perdagangan</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Dampak teknologi terhadap perdagangan dan sistem pembayaran modern.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 15 -->
+                <a href="15.html" target="_blank" class="luxury-card rounded-xl p-6 block group">
+                    <div class="text-amber-500 font-bold text-xs uppercase tracking-widest mb-2">Pertemuan 15</div>
+                    <h3 class="text-xl font-semibold text-white mb-3 group-hover:text-amber-400 transition">Literasi Finansial</h3>
+                    <p class="text-slate-400 text-sm mb-4 font-light leading-relaxed">Konsep dasar, pentingnya, dan cakupan kemampuan literasi finansial.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Buka Materi <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+                <!-- Pertemuan 16: UAS (Special Styling) -->
+                <a href="16.html" target="_blank" class="luxury-card rounded-xl p-6 block group border-amber-500/60 bg-amber-500/10 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-amber-500 text-slate-900 text-[10px] font-bold px-3 py-1 rounded-bl-lg">EVALUASI AKHIR</div>
+                    <div class="text-amber-400 font-bold text-xs uppercase tracking-widest mb-2 flex items-center">
+                        <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Pertemuan 16
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-400 mb-3">Ujian Akhir Semester (UAS)</h3>
+                    <p class="text-slate-300 text-sm mb-4 font-light leading-relaxed">Evaluasi akhir komprehensif seluruh materi semester 1.</p>
+                    <span class="inline-flex items-center text-amber-400 text-xs font-bold uppercase tracking-wider group-hover:translate-x-2 transition-transform">
+                        Mulai Ujian <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </span>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-800 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold serif text-white mb-2">IPS Kelas IX Semester 1</h2>
+            <p class="text-slate-400 mb-6 font-light">MTsN 10 Agam | Ilham Aziz, S.Pd.</p>
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="mailto:ilhamaziz1959@gmail.com" class="text-slate-500 hover:text-amber-400 transition transform hover:scale-110">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </a>
+            </div>
+            <p class="text-slate-600 text-xs tracking-wider">
+                &copy; 2026 Ilham Aziz, S.Pd. Seluruh hak cipta dilindungi undang-undang.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 7: Kearifan Lokal Masyarakat Nusantara | IPS Kelas IX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        h1, h2, h3, h4, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-text {
+            background: linear-gradient(to right, #fcd34d, #f59e0b, #fcd34d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 4s linear infinite;
+        }
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+        .luxury-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(251, 191, 36, 0.15);
+            transition: all 0.3s ease;
+        }
+        .luxury-card:hover {
+            border-color: rgba(251, 191, 36, 0.4);
+        }
+        .btn-gold {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+        }
+        .btn-outline {
+            border: 1px solid rgba(251, 191, 36, 0.5);
+            color: #fbbf24;
+            transition: all 0.3s ease;
+        }
+        .btn-outline:hover {
+            background: rgba(251, 191, 36, 0.1);
+        }
+        .luxury-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .luxury-table th, .luxury-table td {
+            border: 1px solid rgba(251, 191, 36, 0.2);
+            padding: 12px;
+            text-align: left;
+        }
+        .luxury-table th {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: #fbbf24;
+            font-weight: 600;
+        }
+        .luxury-table tr:nth-child(even) {
+            background-color: rgba(15, 23, 42, 0.3);
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; color: black !important; }
+            .luxury-card { background: white !important; border: 1px solid #ccc !important; color: black !important; box-shadow: none !important; backdrop-filter: none !important; }
+            h1, h2, h3, h4, .gold-text { color: black !important; -webkit-text-fill-color: black !important; background: none !important; }
+            a { text-decoration: none; color: black !important; }
+            input, textarea, select { border: 1px solid #999 !important; background: white !important; color: black !important; }
+            .luxury-table th, .luxury-table td { border: 1px solid #000 !important; color: black !important; }
+            .luxury-table th { background-color: #f0f0f0 !important; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-white">
+
+    <nav class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-amber-500/20 no-print">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-amber-400 hover:text-amber-300 font-medium flex items-center gap-2 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Daftar Isi
+            </a>
+            <span class="text-slate-300 font-semibold text-sm hidden md:block">IPS Kelas IX Semester 1 | MTsN 10 Agam</span>
+            <a href="8.html" class="text-amber-400 hover:text-amber-300 font-medium flex items-center gap-2 transition">
+                Pertemuan 8
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 md:px-6 py-12 max-w-5xl">
+        
+        <header class="text-center mb-12">
+            <div class="inline-block px-4 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold tracking-widest uppercase mb-4">
+                🏛️ — Pertemuan Tujuh —
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 serif">Kearifan Lokal Masyarakat Nusantara</h1>
+            <p class="text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
+                Menelusuri kekayaan kearifan lokal (local wisdom) yang dimiliki masyarakat Nusantara sebagai warisan leluhur yang mengandung nilai-nilai luhur, pengetahuan tradisional, dan sistem pengelolaan lingkungan yang berkelanjutan.
+            </p>
+            <div class="mt-6 flex justify-center items-center gap-4 text-sm text-slate-500">
+                <span class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                    Ilham Aziz, S.Pd.
+                </span>
+                <span>|</span>
+                <span>MTsN 10 Agam</span>
+            </div>
+        </header>
+
+        <div class="space-y-8">
+            
+            <!-- Bagian A: Pengertian Kearifan Lokal -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">A</span>
+                    Pengertian Kearifan Lokal
+                </h2>
+                <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                    Kearifan lokal (<em>local wisdom</em>) adalah pengetahuan, nilai, norma, dan praktik-praktik budaya yang dikembangkan oleh suatu masyarakat secara turun-temurun sebagai hasil adaptasi terhadap lingkungan alam, sosial, dan budayanya. Kearifan lokal menjadi pedoman hidup yang mengatur hubungan manusia dengan Tuhan, sesama manusia, dan alam semesta.
+                </p>
+                
+                <h3 class="text-lg font-semibold text-white mb-4">📚 Perspektif Para Ahli</h3>
+                <div class="overflow-x-auto">
+                    <table class="luxury-table rounded-lg mb-6">
+                        <thead>
+                            <tr>
+                                <th class="rounded-tl-lg">Tokoh</th>
+                                <th>Definisi / Konsep Kunci</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300 text-sm font-light">
+                            <tr>
+                                <td class="font-semibold text-amber-400">G. Kartajaya</td>
+                                <td>Kearifan lokal adalah jati diri, esensi, kemampuan, dan keistimewaan budaya suatu masyarakat yang menjadi nyawa dan penopang kehidupan masyarakat tersebut.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">S. Sutaryono</td>
+                                <td>Kearifan lokal adalah pandangan hidup dan ilmu pengetahuan serta berbagai strategi kehidupan yang berwujud aktivitas yang dilakukan oleh masyarakat lokal dalam menjawab berbagai masalah dalam pemenuhan kehidupan mereka.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">H. M. Nasir</td>
+                                <td>Kearifan lokal adalah pengetahuan yang dikembangkan oleh suatu masyarakat tertentu melalui pengalaman yang berhasil dalam mengelola sumber daya alam dan lingkungan.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400 rounded-bl-lg">UNESCO</td>
+                                <td>Kearifan lokal adalah tradisi lisan maupun tertulis yang mencakup pengetahuan, nilai, norma, dan praktik yang diwariskan dari generasi ke generasi.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-slate-800/80 border-l-4 border-amber-500 p-4 rounded-r-lg">
+                    <p class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-1">📌 Kesimpulan Definisi</p>
+                    <p class="text-slate-200 italic">Kearifan lokal adalah seperangkat pengetahuan, nilai, norma, dan praktik budaya yang berkembang dalam suatu masyarakat sebagai hasil adaptasi terhadap lingkungan, diwariskan secara turun-temurun, dan berfungsi sebagai pedoman hidup yang berkelanjutan.</p>
+                </div>
+            </section>
+
+            <!-- Bagian B: Bentuk & Dimensi Kearifan Lokal -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">B</span>
+                    Bentuk & Dimensi Kearifan Lokal
+                </h2>
+                <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                    Kearifan lokal dapat dijumpai dalam berbagai bentuk, mulai dari nilai-nilai abstrak hingga praktik konkret dalam kehidupan sehari-hari. Berikut adalah bentuk-bentuk kearifan lokal yang berkembang di Nusantara:
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/30">
+                        <h3 class="text-lg font-bold text-amber-400 mb-3 flex items-center gap-2">📜 Bentuk Tata Nilai</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Pepatah & Pepatah Petitih</strong> — falsafah hidup dalam bentuk pantun.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Sistem Kepercayaan</strong> — hubungan dengan Tuhan dan alam gaib.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Etika & Moral</strong> — aturan perilaku dalam masyarakat.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Hukum Adat</strong> — regulasi yang mengatur kehidupan sosial.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/30">
+                        <h3 class="text-lg font-bold text-amber-400 mb-3 flex items-center gap-2">🏘️ Bentuk Tata Sosial</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Gotong Royong</strong> — kerja sama sukarela antarwarga.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Musyawarah Mufakat</strong> — pengambilan keputusan bersama.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Sistem Kekerabatan</strong> — matrilineal (Minang), patrilineal (Batak).</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Upacara Adat</strong> — ritual yang memperkuat kohesi sosial.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/30">
+                        <h3 class="text-lg font-bold text-amber-400 mb-3 flex items-center gap-2">🌿 Bentuk Tata Ekologis</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Hutan Larangan</strong> — kawasan hutan yang dilindungi adat.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Sasi</strong> — sistem pengelolaan sumber daya laut/tanah.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Subak</strong> — sistem irigasi tradisional Bali.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Lubuk Larangan</strong> — konservasi sungai di Sumatera.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-amber-500/30">
+                        <h3 class="text-lg font-bold text-amber-400 mb-3 flex items-center gap-2">🎨 Bentuk Tata Estetika</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Seni Pertunjukan</strong> — randai, tari, teater tradisional.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Arsitektur Tradisional</strong> — rumah gadang, joglo, honai.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Kriya & Kerajinan</strong> — songket, ukiran, tenun.</span></li>
+                            <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="text-white">Kuliner Tradisional</strong> — rendang, pempek, gudeg.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tabel Dimensi -->
+                <h3 class="text-lg font-semibold text-white mb-3">📊 Dimensi Kearifan Lokal</h3>
+                <div class="overflow-x-auto">
+                    <table class="luxury-table rounded-lg">
+                        <thead>
+                            <tr>
+                                <th class="rounded-tl-lg">Dimensi</th>
+                                <th>Fungsi</th>
+                                <th class="rounded-tr-lg">Contoh</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300 text-sm font-light">
+                            <tr>
+                                <td class="font-semibold text-amber-400">Spiritual</td>
+                                <td>Mengatur hubungan manusia dengan Tuhan</td>
+                                <td>Upacara adat, doa bersama, ritual panen</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Sosial</td>
+                                <td>Mengatur hubungan antarmanusia</td>
+                                <td>Gotong royong, musyawarah, sistem kekerabatan</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Ekologis</td>
+                                <td>Mengatur hubungan manusia dengan alam</td>
+                                <td>Hutan larangan, sasi, lubuk larangan</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Ekonomi</td>
+                                <td>Mengatur aktivitas ekonomi masyarakat</td>
+                                <td>Subak, lumbung desa, sistem bagi hasil</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400 rounded-bl-lg">Budaya</td>
+                                <td>Melestarikan identitas dan jati diri</td>
+                                <td>Bahasa daerah, seni, arsitektur, kuliner</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Bagian C: Contoh Kearifan Lokal Nusantara -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8 border-amber-500/30 bg-amber-500/5">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">C</span>
+                    Contoh Kearifan Lokal Nusantara
+                </h2>
+                <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                    Nusantara memiliki kekayaan kearifan lokal yang luar biasa beragam. Berikut adalah beberapa contoh kearifan lokal dari berbagai daerah di Indonesia yang telah terbukti berkelanjutan dan relevan hingga saat ini:
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-4 mb-6">
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🌾 Subak (Bali)</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Sistem irigasi tradisional berbasis <em>Tri Hita Karana</em> (harmoni dengan Tuhan, manusia, alam). Diakui UNESCO sebagai Warisan Budaya Dunia (2012).</p>
+                        <p class="text-xs text-amber-300/80 italic">Nilai: Keadilan distribusi air, gotong royong, keberlanjutan.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🐟 Sasi (Maluku & Papua)</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Larangan mengambil hasil alam (laut/hutan) pada periode tertentu untuk menjaga kelestarian sumber daya.</p>
+                        <p class="text-xs text-amber-300/80 italic">Nilai: Konservasi, keadilan antargenerasi, penghormatan alam.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🌳 Hutan Larangan (Baduy, Banten)</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Kawasan hutan yang tidak boleh ditebang atau diganggu, dibagi menjadi <em>hutan larangan ketat</em> dan <em>hutan larangan longgar</em>.</p>
+                        <p class="text-xs text-amber-300/80 italic">Nilai: Konservasi hutan, sumber air, keseimbangan ekosistem.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🏠 Rumah Gadang (Minangkabau)</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Arsitektur tradisional yang tahan gempa, filosofis (bentuk atap = tanduk kerbau), dan mencerminkan sistem matrilineal.</p>
+                        <p class="text-xs text-amber-300/80 italic">Nilai: Adaptasi lingkungan, filosofi hidup, identitas budaya.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">🐟 Lubuk Larangan (Sumatera)</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Sistem konservasi sungai dengan larangan menangkap ikan pada periode tertentu, diakhiri dengan pesta panen ikan bersama.</p>
+                        <p class="text-xs text-amber-300/80 italic">Nilai: Konservasi air, kohesi sosial, keadilan ekonomi.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-700">
+                        <h4 class="text-amber-400 font-bold mb-2 flex items-center gap-2">📖 Surau (Minangkabau)</h4>
+                        <p class="text-sm text-slate-300 font-light mb-2">Lembaga pendidikan tradisional yang berfungsi sebagai pusat belajar agama, adat, dan seni (silat, randai).</p>
+                        <p class="text-xs text-amber-300/80 italic">Nilai: Pendidikan karakter, pewarisan ilmu, pembentukan jati diri.</p>
+                    </div>
+                </div>
+
+                <!-- Tabel Perbandingan -->
+                <h3 class="text-lg font-semibold text-white mb-3">📊 Perbandingan Kearifan Lokal Nusantara</h3>
+                <div class="overflow-x-auto">
+                    <table class="luxury-table rounded-lg">
+                        <thead>
+                            <tr>
+                                <th class="rounded-tl-lg">Daerah</th>
+                                <th>Kearifan Lokal</th>
+                                <th>Fungsi Utama</th>
+                                <th class="rounded-tr-lg">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300 text-sm font-light">
+                            <tr>
+                                <td class="font-semibold text-amber-400">Bali</td>
+                                <td>Subak, Tri Hita Karana</td>
+                                <td>Irigasi, harmoni alam</td>
+                                <td>Warisan UNESCO</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Maluku</td>
+                                <td>Sasi, Pela Gandong</td>
+                                <td>Konservasi laut, persaudaraan</td>
+                                <td>Masih aktif</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Banten</td>
+                                <td>Hutan Larangan Baduy</td>
+                                <td>Konservasi hutan</td>
+                                <td>Masih aktif</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Sumatera Barat</td>
+                                <td>ABS-SBK, Surau, Randai</td>
+                                <td>Adat, pendidikan, seni</td>
+                                <td>Masih aktif</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400">Jawa</td>
+                                <td>Hamemayu Hayuning Bawana</td>
+                                <td>Harmoni alam semesta</td>
+                                <td>Filosofis</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold text-amber-400 rounded-bl-lg">Dayak (Kalimantan)</td>
+                                <td>Hutan Adat, Belian</td>
+                                <td>Konservasi, pengobatan</td>
+                                <td>Terancam</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Bagian D: Fungsi & Manfaat Kearifan Lokal -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">D</span>
+                    Fungsi & Manfaat Kearifan Lokal
+                </h2>
+                <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                    Kearifan lokal bukan sekadar warisan masa lalu, melainkan sistem pengetahuan yang memiliki fungsi vital bagi kelangsungan hidup masyarakat dan kelestarian lingkungan. Berikut adalah fungsi-fungsi utama kearifan lokal:
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-green-500/30">
+                        <h3 class="text-lg font-bold text-green-400 mb-3 flex items-center gap-2">✅ Fungsi Konservasi</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Menjaga kelestarian sumber daya alam.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Melindungi keanekaragaman hayati.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Mencegah eksploitasi berlebihan.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Menjaga keseimbangan ekosistem.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-green-500/30">
+                        <h3 class="text-lg font-bold text-green-400 mb-3 flex items-center gap-2">✅ Fungsi Sosial</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Memperkuat kohesi dan solidaritas sosial.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Menjadi pedoman penyelesaian konflik.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Melestarikan sistem kekerabatan.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Membentuk identitas kolektif.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-green-500/30">
+                        <h3 class="text-lg font-bold text-green-400 mb-3 flex items-center gap-2">✅ Fungsi Pendidikan</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Media pewarisan pengetahuan antargenerasi.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Membentuk karakter dan moral.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Menanamkan nilai-nilai luhur.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Mengembangkan kearifan berpikir.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-5 rounded-xl border border-green-500/30">
+                        <h3 class="text-lg font-bold text-green-400 mb-3 flex items-center gap-2">✅ Fungsi Ekonomi</h3>
+                        <ul class="space-y-2 text-slate-300 text-sm font-light">
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Menjadi basis ekonomi lokal berkelanjutan.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Potensi wisata budaya dan edukasi.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Mengembangkan produk khas daerah.</span></li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span><span>Memperkuat ketahanan pangan lokal.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/80 border-l-4 border-amber-500 p-4 rounded-r-lg">
+                    <p class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-1">📌 Prinsip Utama</p>
+                    <p class="text-slate-200 italic">Kearifan lokal adalah "perpustakaan hidup" yang menyimpan pengetahuan ribuan tahun tentang cara hidup harmonis dengan alam dan sesama. Melestarikannya berarti menjaga masa depan.</p>
+                </div>
+            </section>
+
+            <!-- Bagian E: Studi Kasus Kontekstual -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-6 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">E</span>
+                    Studi Kasus Kontekstual: Kearifan Lokal Minangkabau
+                </h2>
+                <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-700 mb-4">
+                    <h3 class="text-lg font-bold text-white mb-3">📍 Fenomena: ABS-SBK dan Kearifan Lokal di Agam</h3>
+                    <p class="text-slate-300 text-sm font-light leading-relaxed mb-4">
+                        Masyarakat Minangkabau di Kabupaten Agam memiliki sistem kearifan lokal yang sangat kaya dan terstruktur, berlandaskan falsafah <em>"Adat Basandi Syarak, Syarak Basandi Kitabullah"</em> (ABS-SBK). Falsafah ini menjadi fondasi seluruh aspek kehidupan masyarakat, dari tata sosial hingga tata ekologis.
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <p class="text-amber-400 font-semibold mb-1">🏛️ Kearifan Lokal Minang yang Masih Aktif:</p>
+                            <ul class="list-disc list-inside text-slate-300 space-y-1 font-light">
+                                <li><strong>ABS-SBK</strong> — harmoni adat dan agama Islam.</li>
+                                <li><strong>Surau</strong> — pusat pendidikan tradisional.</li>
+                                <li><strong>Randai</strong> — seni pertunjukan berbasis cerita.</li>
+                                <li><strong>Lubuk Larangan</strong> — konservasi sungai di nagari.</li>
+                                <li><strong>Sistem Matrilineal</strong> — garis keturunan ibu.</li>
+                                <li><strong>Balai Adat</strong> — pusat musyawarah ninik mamak.</li>
+                                <li><strong>Alam Takambang Jadi Guru</strong> — filosofi belajar dari alam.</li>
+                                <li><strong>Marantau</strong> — tradisi merantau untuk menuntut ilmu.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="text-amber-400 font-semibold mb-1">⚠️ Tantangan Pelestarian:</p>
+                            <ul class="list-disc list-inside text-slate-300 space-y-1 font-light">
+                                <li>Generasi muda kurang fasih berbahasa Minang.</li>
+                                <li>Fungsi surau mulai tergeser oleh gadget.</li>
+                                <li>Tradisi marantau membuat nagari kehilangan SDM.</li>
+                                <li>Globalisasi mengikis nilai-nilai adat.</li>
+                                <li>Konflik antara nilai modern dan nilai adat.</li>
+                                <li>Berkurangnya ninik mamak yang menguasai adat.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-amber-500/10 border border-amber-500/30 p-4 rounded-lg">
+                    <p class="text-amber-300 text-sm font-light italic">
+                        💡 <strong>Refleksi:</strong> Kearifan lokal Minangkabau membuktikan bahwa tradisi bukan penghambat kemajuan, melainkan fondasi untuk membangun masa depan yang berkarakter. Siswa MTsN 10 Agam memiliki tanggung jawab moral untuk menjadi <strong>"pewaris aktif"</strong> — tidak hanya menerima warisan, tetapi menghidupkannya dalam konteks kekinian.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Bagian F: Referensi -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8">
+                <h2 class="text-2xl font-bold text-amber-400 mb-4 serif flex items-center gap-3">
+                    <span class="bg-amber-500/20 w-10 h-10 rounded-full flex items-center justify-center text-lg">F</span>
+                    Referensi Pendukung
+                </h2>
+                <ul class="space-y-3 text-slate-300 text-sm font-light">
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Sutaryono, S. (2010). <em>Kearifan Lokal Nusantara: Kajian Dampak dan Pelestarian</em>. Jakarta: Direktorat Jenderal Kebudayaan.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Kartajaya, G. (2008). <em>Local Wisdom: Menggali Kearifan Lokal Indonesia</em>. Jakarta: Gramedia.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Nasir, H. M. (2013). <em>Kearifan Lokal: Eksistensi dan Relevansinya</em>. Yogyakarta: Pustaka Pelajar.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Taufik, A. (2012). <em>Minangkabau: Tradisi dan Perubahan</em>. Padang: Universitas Andalas Press.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>Kemendikbud. (2021). <em>Buku Siswa Ilmu Pengetahuan Sosial Kelas IX</em>. Jakarta: Kemendikbud RI.</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-amber-500 mt-1">📖</span>
+                        <span>UNESCO. (2012). <em>Subak System of Bali: World Heritage Inscription</em>. Paris: UNESCO.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- KATA KUNCI & QUOTE -->
+            <section class="luxury-card rounded-2xl p-6 md:p-8 text-center">
+                <h3 class="text-lg font-bold text-white mb-4 uppercase tracking-widest">◆ Kata Kunci Pertemuan Ini</h3>
+                <div class="flex flex-wrap justify-center gap-2 mb-8">
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Kearifan Lokal</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Local Wisdom</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Subak</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Sasi</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Hutan Larangan</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">ABS-SBK</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Surau</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Randai</span>
+                    <span class="px-3 py-1 bg-amber-500/10 text-amber-400 rounded-full text-xs border border-amber-500/30">Nusantara</span>
+                </div>
+                <div class="max-w-2xl mx-auto border-t border-amber-500/20 pt-6">
+                    <p class="text-2xl md:text-3xl serif text-amber-400 mb-3 leading-relaxed" dir="rtl">
+                        ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ
+                    </p>
+                    <p class="text-slate-300 italic font-light">
+                        "Serulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik..."
+                    </p>
+                    <p class="text-amber-500/60 text-sm mt-2 font-semibold">— QS. An-Nahl [16]: 125</p>
+                    <p class="text-slate-400 text-xs mt-3 font-light italic">Ayat ini menegaskan pentingnya hikmah (<em>al-hikmah</em>) — yang salah satu wujudnya adalah kearifan lokal — dalam membimbing masyarakat menuju kebaikan.</p>
+                </div>
+            </section>
+
+            <!-- UJI FORMATIF -->
+            <section id="uji-formatif" class="luxury-card rounded-2xl p-6 md:p-8 border-amber-500/40 bg-amber-500/5">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-white serif mb-2">📝 Uji Formatif Pertemuan 7</h2>
+                    <p class="text-slate-400 text-sm">Evaluasi Pemahaman Kearifan Lokal Masyarakat Nusantara</p>
+                    <div class="flex justify-center gap-4 mt-3 text-xs text-amber-400 font-semibold">
+                        <span>📋 Bagian A: Pilihan Ganda (10 soal, 10 poin/soal)</span>
+                        <span>|</span>
+                        <span>✍️ Bagian B: Essay (5 soal, 20 poin/soal)</span>
+                    </div>
+                </div>
+
+                <form id="quizForm" class="space-y-8">
+                    <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-700">
+                        <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">📋 Identitas Siswa</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Nama Lengkap *</label>
+                                <input type="text" id="nama" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">No. Absen / NIS *</label>
+                                <input type="text" id="nis" required class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Tanggal Ujian</label>
+                                <input type="date" id="tanggal" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Kelas</label>
+                                    <select id="kelas" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition">
+                                        <option>IX-A</option>
+                                        <option>IX-B</option>
+                                        <option>IX-C</option>
+                                        <option>IX-D</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-slate-400 text-xs uppercase tracking-wider mb-1">Semester</label>
+                                    <input type="text" value="1 (Satu)" readonly class="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-2 text-slate-400 cursor-not-allowed">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-400 mb-6 serif border-b border-amber-500/20 pb-2">📋 Bagian A: Pilihan Ganda</h3>
+                        <div class="space-y-6" id="mc-questions">
+                            
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 1.</span> Menurut G. Kartajaya, kearifan lokal adalah jati diri, esensi, kemampuan, dan keistimewaan budaya suatu masyarakat. Istilah lain yang digunakan untuk kearifan lokal adalah...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Local genius</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Local wisdom</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Local culture</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q1" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Local tradition</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 2.</span> Sistem irigasi tradisional di Bali yang berbasis filosofi Tri Hita Karana dan telah diakui UNESCO sebagai Warisan Budaya Dunia adalah...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Sasi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Subak</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Lubuk Larangan</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q2" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Hutan Larangan</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 3.</span> Sistem konservasi sumber daya laut di Maluku dan Papua dengan cara melarang pengambilan hasil alam pada periode tertentu disebut...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Sasi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Subak</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Pela Gandong</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q3" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Ngaben</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 4.</span> Masyarakat Baduy di Banten memiliki kearifan lokal berupa kawasan hutan yang tidak boleh ditebang atau diganggu. Kearifan lokal ini disebut...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Hutan Produksi</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Hutan Lindung</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Hutan Larangan</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q4" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Hutan Konservasi</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 5.</span> Rumah tradisional Minangkabau yang berbentuk seperti tanduk kerbau dan memiliki ketahanan terhadap gempa disebut...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Rumah Joglo</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Rumah Gadang</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Rumah Honai</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q5" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Rumah Tongkonan</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 6.</span> Falsafah hidup masyarakat Minangkabau yang menjadi fondasi kearifan lokal adalah...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Bhinneka Tunggal Ika</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Hamemayu Hayuning Bawana</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Adat Basandi Syarak, Syarak Basandi Kitabullah</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q6" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Tri Hita Karana</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 7.</span> Lembaga pendidikan tradisional di Minangkabau yang berfungsi sebagai pusat belajar agama, adat, dan seni adalah...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Surau</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Pesantren</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Madrasah</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q7" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Balai Adat</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 8.</span> Seni pertunjukan tradisional Minangkabau yang memadukan cerita, tari, dan musik dalam lingkaran disebut...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Tari Piring</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Randai</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Salawat Dulang</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q8" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Pasambahan</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 9.</span> Falsafah Minangkabau "Alam Takambang Jadi Guru" mengandung makna...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Alam harus ditaklukkan untuk kemajuan</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Alam yang terbentang luas menjadi guru bagi kehidupan</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Guru harus berasal dari alam</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q9" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Alam tidak perlu dipelajari</span></label>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Soal 10.</span> Salah satu fungsi utama kearifan lokal dalam bidang ekologis adalah...</p>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="A" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">A. Meningkatkan eksploitasi sumber daya alam</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="B" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">B. Melestarikan lingkungan dan menjaga keseimbangan ekosistem</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="C" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">C. Menghilangkan tradisi lokal</span></label>
+                                    <label class="flex items-center gap-3 cursor-pointer group"><input type="radio" name="q10" value="D" class="accent-amber-500 w-4 h-4"><span class="text-slate-300 group-hover:text-white transition">D. Mendorong industrialisasi</span></label>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-400 mb-6 serif border-b border-amber-500/20 pb-2">✍️ Bagian B: Essay</h3>
+                        <div class="space-y-6">
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 1.</span> Jelaskan pengertian kearifan lokal menurut dua ahli yang berbeda! Kemudian, buatlah kesimpulan definisi kearifan lokal dengan bahasa Anda sendiri!</p>
+                                <textarea name="essay1" rows="3" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 2.</span> Sebutkan dan jelaskan 4 bentuk kearifan lokal (tata nilai, tata sosial, tata ekologis, tata estetika)! Berikan masing-masing satu contoh konkret dari masyarakat Nusantara!</p>
+                                <textarea name="essay2" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 3.</span> Buatlah tabel perbandingan antara Subak (Bali), Sasi (Maluku), dan Hutan Larangan (Baduy) dalam hal daerah asal, fungsi utama, dan nilai yang dikandung!</p>
+                                <textarea name="essay3" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 4.</span> Jelaskan 4 fungsi utama kearifan lokal (konservasi, sosial, pendidikan, ekonomi)! Berikan masing-masing satu contoh konkret dari kehidupan masyarakat!</p>
+                                <textarea name="essay4" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                            <div class="bg-slate-900/30 p-5 rounded-lg border border-slate-700/50">
+                                <p class="text-white font-medium mb-3"><span class="text-amber-500 font-bold">Essay 5.</span> Berdasarkan studi kasus "ABS-SBK dan Kearifan Lokal di Agam", analisislah 3 kearifan lokal Minangkabau yang masih aktif hingga saat ini dan 2 tantangan yang dihadapi! Bagaimana cara kamu sebagai siswa MTsN 10 Agam berkontribusi dalam melestarikan kearifan lokal tersebut?</p>
+                                <textarea name="essay5" rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white focus:border-amber-500 focus:outline-none transition" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="hasil-uji" class="bg-slate-900/80 border-2 border-amber-500/50 rounded-xl p-6 md:p-8 text-center space-y-6">
+                        <h3 class="text-2xl font-bold text-white serif">📊 Hasil Uji Formatif</h3>
+                        
+                        <div class="grid md:grid-cols-3 gap-4 max-w-2xl mx-auto">
+                            <div class="bg-slate-800 p-4 rounded-lg">
+                                <p class="text-slate-400 text-xs uppercase tracking-wider mb-1">📋 Pilihan Ganda</p>
+                                <p class="text-3xl font-bold text-amber-400"><span id="skorPG">0</span> <span class="text-lg text-slate-500">/ 100</span></p>
+                            </div>
+                            <div class="bg-slate-800 p-4 rounded-lg">
+                                <p class="text-slate-400 text-xs uppercase tracking-wider mb-1">✍️ Essay</p>
+                                <p class="text-xl font-bold text-amber-400" id="skorEssay">Menunggu Penilaian</p>
+                            </div>
+                            <div class="bg-slate-800 p-4 rounded-lg border border-amber-500/30">
+                                <p class="text-slate-400 text-xs uppercase tracking-wider mb-1">Skor Akhir</p>
+                                <p class="text-2xl font-bold text-white" id="skorAkhir">0</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row gap-3 justify-center no-print">
+                            <button type="button" onclick="hitungNilai()" class="btn-gold text-slate-900 font-bold py-3 px-6 rounded-lg shadow-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                                Kirim Jawaban & Lihat Hasil
+                            </button>
+                            <button type="button" onclick="unduhPDF()" class="btn-outline font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                Unduh PDF Lengkap
+                            </button>
+                            <button type="button" onclick="unduhSkor()" class="btn-outline font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                                Unduh Skor (TXT)
+                            </button>
+                            <button type="button" onclick="kirimEmail()" class="btn-outline font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                Kirim ke Email Guru
+                            </button>
+                            <button type="button" onclick="mulaiUlang()" class="bg-slate-700 hover:bg-slate-600 text-white font-semibold py-3 px-6 rounded-lg transition flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                                Mulai Ulang
+                            </button>
+                        </div>
+                        <p class="text-slate-500 text-xs italic mt-4">* Skor Essay dinilai secara manual oleh guru. Skor Akhir saat ini hanya menampilkan skor Pilihan Ganda.</p>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-800 py-12 mt-12 no-print">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center gap-6 mb-6">
+                <a href="index.html" class="text-slate-400 hover:text-amber-400 transition flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    Daftar Isi Buku
+                </a>
+                <a href="mailto:ilhamaziz1959@gmail.com" class="text-slate-400 hover:text-amber-400 transition flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    Email Penulis
+                </a>
+            </div>
+            <p class="text-slate-500 text-sm">
+                © 2026 Ilham Aziz, S.Pd. — MTsN 10 Agam.<br>
+                Hak Cipta Dilindungi Undang-Undang.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const correctAnswers = {
+            q1: 'B', // Local wisdom
+            q2: 'B', // Subak
+            q3: 'A', // Sasi
+            q4: 'C', // Hutan Larangan
+            q5: 'B', // Rumah Gadang
+            q6: 'C', // ABS-SBK
+            q7: 'A', // Surau
+            q8: 'B', // Randai
+            q9: 'B', // Alam menjadi guru
+            q10: 'B' // Melestarikan lingkungan
+        };
+
+        function hitungNilai() {
+            const nama = document.getElementById('nama').value;
+            if (!nama) {
+                alert("Harap isi Nama Lengkap terlebih dahulu!");
+                document.getElementById('nama').focus();
+                return;
+            }
+
+            let skorPG = 0;
+            let allAnswered = true;
+
+            for (let i = 1; i <= 10; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                if (!selected) {
+                    allAnswered = false;
+                } else if (selected.value === correctAnswers[`q${i}`]) {
+                    skorPG += 10;
+                }
+            }
+
+            if (!allAnswered) {
+                if (!confirm("Anda belum menjawab semua soal Pilihan Ganda. Yakin ingin mengirim?")) {
+                    return;
+                }
+            }
+
+            document.getElementById('skorPG').innerText = skorPG;
+            document.getElementById('skorEssay').innerText = "Menunggu Penilaian Guru";
+            document.getElementById('skorAkhir').innerText = skorPG + " (PG) + Essay (Dinilai Guru)";
+            
+            document.getElementById('hasil-uji').scrollIntoView({ behavior: 'smooth' });
+            alert(`Terima kasih, ${nama}! Jawaban Pilihan Ganda berhasil dinilai.\nSkor Anda: ${skorPG}/100.\nJawaban Essay akan dinilai secara manual oleh Bapak Ilham Aziz, S.Pd.`);
+        }
+
+        function unduhPDF() {
+            window.print();
+        }
+
+        function unduhSkor() {
+            const nama = document.getElementById('nama').value || 'Siswa';
+            const nis = document.getElementById('nis').value || '-';
+            const kelas = document.getElementById('kelas').value || '-';
+            const skorPG = document.getElementById('skorPG').innerText;
+            
+            const text = `HASIL UJI FORMATIF - PERTEMUAN 7\n` +
+                         `========================================\n` +
+                         `Mata Pelajaran : IPS Kelas IX Semester 1\n` +
+                         `Materi         : Kearifan Lokal Masyarakat Nusantara\n` +
+                         `Nama           : ${nama}\n` +
+                         `NIS            : ${nis}\n` +
+                         `Kelas          : ${kelas}\n` +
+                         `Tanggal        : ${new Date().toLocaleDateString('id-ID')}\n` +
+                         `----------------------------------------\n` +
+                         `Skor Pilihan Ganda : ${skorPG} / 100\n` +
+                         `Skor Essay         : Menunggu Penilaian Guru\n` +
+                         `========================================\n` +
+                         `Dokumen ini dibuat secara otomatis dari sistem pembelajaran digital MTsN 10 Agam.`;
+            
+            const blob = new Blob([text], { type: 'text/plain' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `Skor_Uji_Formatif_Pertemuan7_${nama.replace(/\s+/g, '_')}.txt`;
+            a.click();
+        }
+
+        function kirimEmail() {
+            const nama = document.getElementById('nama').value || 'Siswa';
+            const nis = document.getElementById('nis').value || '-';
+            const kelas = document.getElementById('kelas').value || '-';
+            const skorPG = document.getElementById('skorPG').innerText;
+            
+            const subject = `Hasil Uji Formatif Pertemuan 7 - ${nama} (${kelas})`;
+            const body = `Yth. Bapak Ilham Aziz, S.Pd.,\n\n` +
+                         `Berikut adalah hasil uji formatif saya:\n` +
+                         `Nama  : ${nama}\n` +
+                         `NIS   : ${nis}\n` +
+                         `Kelas : ${kelas}\n` +
+                         `Skor Pilihan Ganda : ${skorPG}/100\n\n` +
+                         `Jawaban Essay telah saya kerjakan pada lembar uji formatif digital dan siap untuk dinilai.\n\n` +
+                         `Terima kasih.\n` +
+                         `Hormat saya,\n${nama}`;
+            
+            window.location.href = `mailto:ilhamaziz1959@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+
+        function mulaiUlang() {
+            if (confirm("Apakah Anda yakin ingin mengosongkan semua jawaban dan memulai ulang?")) {
+                document.getElementById('quizForm').reset();
+                document.getElementById('skorPG').innerText = "0";
+                document.getElementById('skorEssay').innerText = "Menunggu Penilaian";
+                document.getElementById('skorAkhir').innerText = "0";
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('tanggal').value = today;
+        });
+    </script>
+</body>
+</html>
