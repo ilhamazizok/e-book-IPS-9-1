@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 10: Konsep dan Sejarah Uang | IPS Kelas IX</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display (Luxury) & Inter (Modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom Config for Luxury Theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            900: '#0f172a', // Deep Navy
+                            800: '#1e293b',
+                            700: '#334155',
+                            gold: '#d4af37', // Classic Gold
+                            goldLight: '#f3e5ab',
+                            cream: '#f8f5f2',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 40px -10px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .content-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        .content-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-luxury-900 text-luxury-cream antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-luxury-900/90 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-xl font-bold gold-gradient-text">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-4">
+                    <span class="text-sm text-gray-400">IPS Kelas IX Semester 1</span>
+                    <span class="h-4 w-px bg-luxury-gold/30"></span>
+                    <span class="text-sm font-semibold text-luxury-gold">Pertemuan 10</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 border border-luxury-gold/40 rounded-full bg-luxury-gold/10 backdrop-blur-sm">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase">Sub Materi: Uang dan Lembaga Keuangan</span>
+        </div>
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            Anatomi <span class="gold-gradient-text">Uang</span><br>
+            Sejarah, Syarat, dan Fungsinya
+        </h1>
+        <p class="text-lg text-gray-400 max-w-3xl mx-auto font-light leading-relaxed">
+            Memahami evolusi alat tukar manusia, dari sistem barter hingga uang modern, serta mengidentifikasi syarat dan fungsi vital uang dalam menggerakkan roda perekonomian.
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 space-y-8">
+
+        <!-- Section 1: Pengertian & Sejarah -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">1</span>
+                Pengertian dan Sejarah Singkat Uang
+            </h2>
+            <div class="space-y-4 text-gray-300 font-light leading-relaxed">
+                <p>
+                    <strong class="text-white">Uang</strong> adalah segala sesuatu yang diterima secara umum oleh masyarakat sebagai alat perantara untuk melakukan pertukaran barang dan jasa.
+                </p>
+                <p>
+                    Sejarah uang bermula dari sistem <strong class="text-luxury-goldLight">Barter</strong> (tukar-menukar barang), yang memiliki kelemahan seperti sulitnya menemukan kecocokan kebutuhan (<em>double coincidence of wants</em>). Kemudian berkembang menjadi <strong class="text-luxury-goldLight">Uang Barang</strong> (komoditas seperti garam, kerang, atau emas), hingga akhirnya berevolusi menjadi <strong class="text-luxury-goldLight">Uang Modern</strong> (kertas dan logam) yang nilainya dijamin oleh otoritas moneter negara.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Syarat-Syarat Uang -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">2</span>
+                Syarat-Syarat Suatu Benda Dapat Disebut Uang
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-luxury-900/50 p-6 rounded-xl border border-luxury-gold/10 hover:border-luxury-gold/30 transition-colors">
+                    <h3 class="font-semibold text-luxury-goldLight mb-2 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Diterima Secara Umum (Acceptability)
+                    </h3>
+                    <p class="text-sm text-gray-400 font-light">Benda tersebut harus diakui dan diterima oleh seluruh lapisan masyarakat sebagai alat tukar.</p>
+                </div>
+                <div class="bg-luxury-900/50 p-6 rounded-xl border border-luxury-gold/10 hover:border-luxury-gold/30 transition-colors">
+                    <h3 class="font-semibold text-luxury-goldLight mb-2 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Tahan Lama (Durability)
+                    </h3>
+                    <p class="text-sm text-gray-400 font-light">Bahan pembuat uang harus awet, tidak mudah rusak, sobek, atau pudar.</p>
+                </div>
+                <div class="bg-luxury-900/50 p-6 rounded-xl border border-luxury-gold/10 hover:border-luxury-gold/30 transition-colors">
+                    <h3 class="font-semibold text-luxury-goldLight mb-2 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Mudah Dibawa (Portability)
+                    </h3>
+                    <p class="text-sm text-gray-400 font-light">Uang harus praktis dan mudah dipindahkan atau dibawa ke mana saja tanpa memberatkan.</p>
+                </div>
+                <div class="bg-luxury-900/50 p-6 rounded-xl border border-luxury-gold/10 hover:border-luxury-gold/30 transition-colors">
+                    <h3 class="font-semibold text-luxury-goldLight mb-2 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Mudah Dibagi (Divisibility)
+                    </h3>
+                    <p class="text-sm text-gray-400 font-light">Nilai uang harus dapat dipecah menjadi satuan yang lebih kecil tanpa mengurangi nilainya.</p>
+                </div>
+                <div class="bg-luxury-900/50 p-6 rounded-xl border border-luxury-gold/10 hover:border-luxury-gold/30 transition-colors md:col-span-2">
+                    <h3 class="font-semibold text-luxury-goldLight mb-2 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Nilainya Stabil dan Terjamin (Scarcity)
+                    </h3>
+                    <p class="text-sm text-gray-400 font-light">Jumlahnya tidak boleh berlebihan (langka) agar nilainya tidak anjlok, dan dijamin oleh lembaga yang berwenang (misalnya Bank Indonesia).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Fungsi Uang -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">3</span>
+                Fungsi Uang
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-4 border-b border-luxury-gold/30 pb-2">Fungsi Asli</h3>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">01.</span>
+                            <div>
+                                <strong class="text-luxury-goldLight block">Alat Tukar (Medium of Exchange)</strong>
+                                <span class="text-sm text-gray-400 font-light">Mempermudah pertukaran barang/jasa tanpa harus barter.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">02.</span>
+                            <div>
+                                <strong class="text-luxury-goldLight block">Satuan Hitung (Unit of Account)</strong>
+                                <span class="text-sm text-gray-400 font-light">Menentukan dan membandingkan nilai suatu barang atau jasa.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-4 border-b border-luxury-gold/30 pb-2">Fungsi Turunan</h3>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">01.</span>
+                            <div>
+                                <strong class="text-luxury-goldLight block">Alat Pembayaran yang Sah</strong>
+                                <span class="text-sm text-gray-400 font-light">Digunakan untuk melunasi kewajiban (utang, pajak, denda).</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">02.</span>
+                            <div>
+                                <strong class="text-luxury-goldLight block">Alat Penimbun Kekayaan</strong>
+                                <span class="text-sm text-gray-400 font-light">Uang dapat disimpan untuk kebutuhan masa depan.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">03.</span>
+                            <div>
+                                <strong class="text-luxury-goldLight block">Alat Pemindah Kekayaan</strong>
+                                <span class="text-sm text-gray-400 font-light">Memudahkan pemindahan aset, misalnya menjual tanah di desa untuk dibelikan di kota.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Jenis-Jenis Uang -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury bg-gradient-to-br from-luxury-gold/10 to-transparent">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">4</span>
+                Jenis-Jenis Uang Berdasarkan Lembaga Penerbit
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-luxury-900/80 p-6 rounded-xl border border-luxury-gold/20">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-xl text-luxury-goldLight">Uang Kartal</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light mb-3">Uang yang diterbitkan oleh Bank Sentral (Bank Indonesia) dan berlaku umum sebagai alat pembayaran yang sah.</p>
+                    <ul class="text-sm text-gray-300 font-light list-disc list-inside space-y-1">
+                        <li><strong>Uang Logam:</strong> Terbuat dari emas, perak, atau tembaga (misal: Rp1.000, Rp500).</li>
+                        <li><strong>Uang Kertas:</strong> Terbuat dari kertas khusus dengan fitur keamanan (misal: Rp50.000, Rp100.000).</li>
+                    </ul>
+                </div>
+                <div class="bg-luxury-900/80 p-6 rounded-xl border border-luxury-gold/20">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-xl text-luxury-goldLight">Uang Giral</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light mb-3">Uang yang diterbitkan oleh Bank Umum dalam bentuk simpanan (deposito) yang dapat ditarik sewaktu-waktu menggunakan cek, bilyet giro, atau kartu debit.</p>
+                    <ul class="text-sm text-gray-300 font-light list-disc list-inside space-y-1">
+                        <li>Contoh: Saldo di rekening bank, <em>e-wallet</em> (GoPay, OVO), dan <em>mobile banking</em>.</li>
+                        <li>Keunggulan: Lebih aman untuk transaksi bernilai besar dan mudah dibawa.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kesimpulan -->
+        <section class="text-center py-8">
+            <div class="inline-block border-l-4 border-luxury-gold pl-6 text-left max-w-3xl">
+                <p class="font-serif text-xl md:text-2xl italic text-luxury-goldLight mb-2">
+                    "Uang bukanlah tujuan akhir, melainkan alat yang dirancang untuk mempermudah interaksi ekonomi. Memahami hakikat uang adalah langkah pertama menuju kecerdasan finansial."
+                </p>
+                <p class="text-sm text-gray-400 font-medium">— Ilham Aziz, S.Pd</p>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8 border-t border-luxury-gold/20">
+            <a href="9.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg border border-luxury-gold/30 hover:bg-luxury-gold/10 transition-all duration-300 w-full sm:w-auto justify-center">
+                <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                <div class="text-left">
+                    <span class="block text-xs text-gray-400 uppercase tracking-wider">Sebelumnya</span>
+                    <span class="block text-sm font-semibold text-white">Pertemuan 09 (UTS)</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="px-6 py-3 rounded-lg bg-luxury-gold/10 text-luxury-gold border border-luxury-gold/30 hover:bg-luxury-gold hover:text-luxury-900 transition-all duration-300 text-sm font-semibold">
+                Daftar Materi
+            </a>
+
+            <a href="11.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg bg-luxury-gold text-luxury-900 hover:bg-luxury-goldLight transition-all duration-300 shadow-luxury w-full sm:w-auto justify-center">
+                <div class="text-right">
+                    <span class="block text-xs text-luxury-900/70 uppercase tracking-wider">Selanjutnya</span>
+                    <span class="block text-sm font-bold">Pertemuan 11</span>
+                </div>
+                <svg class="w-5 h-5 text-luxury-900 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/20 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="font-serif text-2xl font-bold gold-gradient-text mb-4">IPS Kelas IX</h3>
+            <p class="text-gray-400 text-sm mb-6 max-w-md mx-auto">
+                Dikembangkan oleh <strong class="text-luxury-gold">Ilham Aziz, S.Pd</strong><br>
+                MTsN 10 Agam | ilhamaziz1959@gmail.com
+            </p>
+            <div class="border-t border-luxury-gold/10 pt-6">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2024 Hak Cipta Dilindungi. Materi ini ditujukan untuk keperluan pembelajaran.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

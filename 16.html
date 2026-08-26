@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian Akhir Semester | IPS Kelas IX</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                            gold: '#d4af37',
+                            goldLight: '#f3e5ab',
+                            cream: '#f8f5f2',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 40px -10px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .content-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        .question-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.3s ease;
+        }
+        .question-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+        }
+        .option-label {
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .option-label:hover {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+        input[type="radio"]:checked + .option-label,
+        input[type="checkbox"]:checked + .option-label {
+            background: rgba(212, 175, 55, 0.15);
+            border-color: #d4af37;
+        }
+        .correct-answer {
+            background: rgba(34, 197, 94, 0.15) !important;
+            border-color: #22c55e !important;
+        }
+        .wrong-answer {
+            background: rgba(239, 68, 68, 0.15) !important;
+            border-color: #ef4444 !important;
+        }
+        .section-badge {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(212, 175, 55, 0.05));
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .score-display {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .match-select {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: #f8f5f2;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+        }
+        .match-select:focus {
+            outline: none;
+            border-color: #d4af37;
+        }
+        .timer-bar {
+            background: linear-gradient(90deg, #d4af37, #f3e5ab);
+            transition: width 1s linear;
+        }
+    </style>
+</head>
+<body class="bg-luxury-900 text-luxury-cream antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-luxury-900/90 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-xl font-bold gold-gradient-text">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-4">
+                    <span class="text-sm text-gray-400">IPS Kelas IX Semester 1</span>
+                    <span class="h-4 w-px bg-luxury-gold/30"></span>
+                    <span class="text-sm font-semibold text-luxury-gold">UAS</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="pt-32 pb-12 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 border border-luxury-gold/40 rounded-full bg-luxury-gold/10 backdrop-blur-sm">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase">Evaluasi Akhir Semester</span>
+        </div>
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            Ujian Akhir <span class="gold-gradient-text">Semester</span>
+        </h1>
+        <p class="text-lg text-gray-400 max-w-3xl mx-auto font-light leading-relaxed mb-8">
+            Evaluasi komprehensif seluruh materi Pertemuan 1–15. Kerjakan dengan teliti dan jujur — karena ujian ini adalah cerminan pemahaman Anda.
+        </p>
+
+        <!-- Info Ujian -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
+            <div class="content-card rounded-xl p-4 text-center">
+                <div class="text-3xl font-bold text-luxury-gold">50</div>
+                <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Total Soal</div>
+            </div>
+            <div class="content-card rounded-xl p-4 text-center">
+                <div class="text-3xl font-bold text-luxury-gold">4</div>
+                <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Jenis Soal</div>
+            </div>
+            <div class="content-card rounded-xl p-4 text-center">
+                <div class="text-3xl font-bold text-luxury-gold">15</div>
+                <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Pertemuan</div>
+            </div>
+            <div class="content-card rounded-xl p-4 text-center">
+                <div class="text-3xl font-bold text-luxury-gold">100</div>
+                <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Skor Maksimal</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 space-y-12">
+
+        <!-- Instruksi -->
+        <section class="content-card rounded-2xl p-6 md:p-8">
+            <h2 class="font-serif text-xl md:text-2xl font-semibold text-luxury-gold mb-4 flex items-center gap-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Petunjuk Pengerjaan
+            </h2>
+            <ul class="space-y-2 text-sm text-gray-300 font-light">
+                <li class="flex gap-3"><span class="text-luxury-gold">①</span> <strong class="text-white">Pilihan Ganda:</strong> Pilih satu jawaban yang paling tepat.</li>
+                <li class="flex gap-3"><span class="text-luxury-gold">②</span> <strong class="text-white">Pilihan Ganda Kompleks:</strong> Pilih <em>lebih dari satu</em> jawaban yang benar.</li>
+                <li class="flex gap-3"><span class="text-luxury-gold">③</span> <strong class="text-white">Benar/Salah:</strong> Tentukan apakah pernyataan Benar atau Salah.</li>
+                <li class="flex gap-3"><span class="text-luxury-gold">④</span> <strong class="text-white">Menjodohkan:</strong> Pasangkan konsep dengan penjelasan yang tepat.</li>
+                <li class="flex gap-3"><span class="text-luxury-gold">⑤</span> Klik tombol <strong class="text-luxury-goldLight">"Periksa Jawaban"</strong> di akhir untuk melihat skor dan kunci jawaban.</li>
+            </ul>
+        </section>
+
+        <!-- ==================== BAGIAN A: PILIHAN GANDA ==================== -->
+        <section>
+            <div class="section-badge rounded-xl p-4 mb-6 flex items-center justify-between">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-luxury-gold">Bagian A</h2>
+                    <p class="text-sm text-gray-400">Pilihan Ganda · 20 Soal · @1 poin</p>
+                </div>
+                <div class="text-right">
+                    <div class="text-3xl font-bold text-luxury-gold">20</div>
+                    <div class="text-xs text-gray-400 uppercase">Soal</div>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+
+                <!-- Soal 1 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">1.</span> Perubahan sosial yang terjadi secara cepat dan menyangkut dasar-dasar pokok kehidupan masyarakat disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q1" id="q1a" value="a" class="hidden"><label for="q1a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Evolusi</label>
+                        <input type="radio" name="q1" id="q1b" value="b" class="hidden"><label for="q1b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Revolusi</label>
+                        <input type="radio" name="q1" id="q1c" value="c" class="hidden"><label for="q1c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Reformasi</label>
+                        <input type="radio" name="q1" id="q1d" value="d" class="hidden"><label for="q1d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Modernisasi</label>
+                    </div>
+                </div>
+
+                <!-- Soal 2 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">2.</span> Penemuan telepon oleh Alexander Graham Bell merupakan contoh perubahan sosial berdasarkan...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q2" id="q2a" value="a" class="hidden"><label for="q2a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Pengaruh budaya lain</label>
+                        <input type="radio" name="q2" id="q2b" value="b" class="hidden"><label for="q2b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Penemuan baru (inovasi)</label>
+                        <input type="radio" name="q2" id="q2c" value="c" class="hidden"><label for="q2c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Konflik dalam masyarakat</label>
+                        <input type="radio" name="q2" id="q2d" value="d" class="hidden"><label for="q2d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Perubahan lingkungan alam</label>
+                    </div>
+                </div>
+
+                <!-- Soal 3 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">3.</span> Dampak negatif perubahan sosial yang berkaitan dengan lunturnya nilai-nilai tradisional adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q3" id="q3a" value="a" class="hidden"><label for="q3a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Meningkatnya efisiensi kerja</label>
+                        <input type="radio" name="q3" id="q3b" value="b" class="hidden"><label for="q3b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Anomie (ketidakpastian norma)</label>
+                        <input type="radio" name="q3" id="q3c" value="c" class="hidden"><label for="q3c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Kemajuan teknologi</label>
+                        <input type="radio" name="q3" id="q3d" value="d" class="hidden"><label for="q3d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Mobilitas sosial meningkat</label>
+                    </div>
+                </div>
+
+                <!-- Soal 4 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">4.</span> Ciri utama masyarakat modern adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q4" id="q4a" value="a" class="hidden"><label for="q4a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Berpikir secara mistis</label>
+                        <input type="radio" name="q4" id="q4b" value="b" class="hidden"><label for="q4b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Mengandalkan tradisi turun-temurun</label>
+                        <input type="radio" name="q4" id="q4c" value="c" class="hidden"><label for="q4c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Berorientasi pada masa depan dan rasional</label>
+                        <input type="radio" name="q4" id="q4d" value="d" class="hidden"><label for="q4d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Menutup diri dari perubahan</label>
+                    </div>
+                </div>
+
+                <!-- Soal 5 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">5.</span> Proses integrasi antarbangsa dan masyarakat di seluruh dunia yang didorong oleh teknologi dan perdagangan internasional disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q5" id="q5a" value="a" class="hidden"><label for="q5a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Modernisasi</label>
+                        <input type="radio" name="q5" id="q5b" value="b" class="hidden"><label for="q5b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Urbanisasi</label>
+                        <input type="radio" name="q5" id="q5c" value="c" class="hidden"><label for="q5c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Globalisasi</label>
+                        <input type="radio" name="q5" id="q5d" value="d" class="hidden"><label for="q5d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Westernisasi</label>
+                    </div>
+                </div>
+
+                <!-- Soal 6 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">6.</span> Salah satu dampak positif globalisasi di bidang ekonomi adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q6" id="q6a" value="a" class="hidden"><label for="q6a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Matinya usaha kecil lokal</label>
+                        <input type="radio" name="q6" id="q6b" value="b" class="hidden"><label for="q6b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Terbukanya pasar internasional bagi produk lokal</label>
+                        <input type="radio" name="q6" id="q6c" value="c" class="hidden"><label for="q6c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Ketergantungan pada produk impor</label>
+                        <input type="radio" name="q6" id="q6d" value="d" class="hidden"><label for="q6d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Hilangnya identitas budaya</label>
+                    </div>
+                </div>
+
+                <!-- Soal 7 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">7.</span> Sikap yang tepat dalam menghadapi globalisasi adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q7" id="q7a" value="a" class="hidden"><label for="q7a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Menolak seluruh budaya asing</label>
+                        <input type="radio" name="q7" id="q7b" value="b" class="hidden"><label for="q7b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Menerima tanpa filter semua pengaruh asing</label>
+                        <input type="radio" name="q7" id="q7c" value="c" class="hidden"><label for="q7c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Selektif — menyaring sesuai nilai dan kepribadian bangsa</label>
+                        <input type="radio" name="q7" id="q7d" value="d" class="hidden"><label for="q7d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Mengisolasi diri dari dunia internasional</label>
+                    </div>
+                </div>
+
+                <!-- Soal 8 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">8.</span> Sistem irigasi tradisional Subak di Bali yang diakui UNESCO merupakan contoh...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q8" id="q8a" value="a" class="hidden"><label for="q8a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Globalisasi budaya</label>
+                        <input type="radio" name="q8" id="q8b" value="b" class="hidden"><label for="q8b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Kearifan lokal</label>
+                        <input type="radio" name="q8" id="q8c" value="c" class="hidden"><label for="q8c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Modernisasi pertanian</label>
+                        <input type="radio" name="q8" id="q8d" value="d" class="hidden"><label for="q8d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Westernisasi</label>
+                    </div>
+                </div>
+
+                <!-- Soal 9 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">9.</span> Salah satu upaya pelestarian kearifan lokal di era digital adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q9" id="q9a" value="a" class="hidden"><label for="q9a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Melarang penggunaan teknologi</label>
+                        <input type="radio" name="q9" id="q9b" value="b" class="hidden"><label for="q9b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Mendokumentasikan budaya melalui media digital</label>
+                        <input type="radio" name="q9" id="q9c" value="c" class="hidden"><label for="q9c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Mengganti seluruh tradisi dengan budaya asing</label>
+                        <input type="radio" name="q9" id="q9d" value="d" class="hidden"><label for="q9d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Menutup diri dari pergaulan global</label>
+                    </div>
+                </div>
+
+                <!-- Soal 10 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">10.</span> Benda yang diterima umum sebagai alat tukar dan memenuhi syarat-syarat tertentu disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q10" id="q10a" value="a" class="hidden"><label for="q10a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Barang komoditas</label>
+                        <input type="radio" name="q10" id="q10b" value="b" class="hidden"><label for="q10b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Uang</label>
+                        <input type="radio" name="q10" id="q10c" value="c" class="hidden"><label for="q10c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Cek</label>
+                        <input type="radio" name="q10" id="q10d" value="d" class="hidden"><label for="q10d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Saham</label>
+                    </div>
+                </div>
+
+                <!-- Soal 11 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">11.</span> Berikut yang BUKAN merupakan syarat suatu benda dapat dijadikan uang adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q11" id="q11a" value="a" class="hidden"><label for="q11a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Diterima secara umum</label>
+                        <input type="radio" name="q11" id="q11b" value="b" class="hidden"><label for="q11b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Tahan lama</label>
+                        <input type="radio" name="q11" id="q11c" value="c" class="hidden"><label for="q11c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Nilainya mudah berubah-ubah</label>
+                        <input type="radio" name="q11" id="q11d" value="d" class="hidden"><label for="q11d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Mudah dibagi</label>
+                    </div>
+                </div>
+
+                <!-- Soal 12 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">12.</span> Uang yang diterbitkan oleh Bank Sentral (Bank Indonesia) dalam bentuk logam dan kertas disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q12" id="q12a" value="a" class="hidden"><label for="q12a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Uang giral</label>
+                        <input type="radio" name="q12" id="q12b" value="b" class="hidden"><label for="q12b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Uang kartal</label>
+                        <input type="radio" name="q12" id="q12c" value="c" class="hidden"><label for="q12c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Uang elektronik</label>
+                        <input type="radio" name="q12" id="q12d" value="d" class="hidden"><label for="q12d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Uang kripto</label>
+                    </div>
+                </div>
+
+                <!-- Soal 13 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">13.</span> Lembaga keuangan yang bertugas menjaga kestabilan nilai Rupiah dan mengatur kebijakan moneter adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q13" id="q13a" value="a" class="hidden"><label for="q13a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Otoritas Jasa Keuangan (OJK)</label>
+                        <input type="radio" name="q13" id="q13b" value="b" class="hidden"><label for="q13b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Bank Indonesia</label>
+                        <input type="radio" name="q13" id="q13c" value="c" class="hidden"><label for="q13c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Bank Umum</label>
+                        <input type="radio" name="q13" id="q13d" value="d" class="hidden"><label for="q13d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Bursa Efek Indonesia</label>
+                    </div>
+                </div>
+
+                <!-- Soal 14 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">14.</span> Pegadaian termasuk jenis lembaga keuangan...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q14" id="q14a" value="a" class="hidden"><label for="q14a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Bank Sentral</label>
+                        <input type="radio" name="q14" id="q14b" value="b" class="hidden"><label for="q14b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Bank Umum</label>
+                        <input type="radio" name="q14" id="q14c" value="c" class="hidden"><label for="q14c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Non-Bank</label>
+                        <input type="radio" name="q14" id="q14d" value="d" class="hidden"><label for="q14d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Koperasi</label>
+                    </div>
+                </div>
+
+                <!-- Soal 15 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">15.</span> Konsep masyarakat jaringan (Network Society) pertama kali diperkenalkan oleh...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q15" id="q15a" value="a" class="hidden"><label for="q15a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Karl Marx</label>
+                        <input type="radio" name="q15" id="q15b" value="b" class="hidden"><label for="q15b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Max Weber</label>
+                        <input type="radio" name="q15" id="q15c" value="c" class="hidden"><label for="q15c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Manuel Castells</label>
+                        <input type="radio" name="q15" id="q15d" value="d" class="hidden"><label for="q15d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Emile Durkheim</label>
+                    </div>
+                </div>
+
+                <!-- Soal 16 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">16.</span> Aturan perilaku sopan di dunia maya disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q16" id="q16a" value="a" class="hidden"><label for="q16a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Etika</label>
+                        <input type="radio" name="q16" id="q16b" value="b" class="hidden"><label for="q16b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Netiquette</label>
+                        <input type="radio" name="q16" id="q16c" value="c" class="hidden"><label for="q16c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Moral</label>
+                        <input type="radio" name="q16" id="q16d" value="d" class="hidden"><label for="q16d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Hukum positif</label>
+                    </div>
+                </div>
+
+                <!-- Soal 17 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">17.</span> Standar kode QR nasional yang memungkinkan satu kode untuk semua aplikasi pembayaran di Indonesia disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q17" id="q17a" value="a" class="hidden"><label for="q17a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. NFC</label>
+                        <input type="radio" name="q17" id="q17b" value="b" class="hidden"><label for="q17b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. E-Wallet</label>
+                        <input type="radio" name="q17" id="q17c" value="c" class="hidden"><label for="q17c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. QRIS</label>
+                        <input type="radio" name="q17" id="q17d" value="d" class="hidden"><label for="q17d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Virtual Account</label>
+                    </div>
+                </div>
+
+                <!-- Soal 18 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">18.</span> Model bisnis e-commerce di mana perusahaan menjual langsung ke konsumen disebut...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q18" id="q18a" value="a" class="hidden"><label for="q18a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. B2B</label>
+                        <input type="radio" name="q18" id="q18b" value="b" class="hidden"><label for="q18b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. B2C</label>
+                        <input type="radio" name="q18" id="q18c" value="c" class="hidden"><label for="q18c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. C2C</label>
+                        <input type="radio" name="q18" id="q18d" value="d" class="hidden"><label for="q18d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. C2B</label>
+                    </div>
+                </div>
+
+                <!-- Soal 19 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">19.</span> Menurut OJK, literasi finansial mencakup tiga aspek utama, yaitu...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q19" id="q19a" value="a" class="hidden"><label for="q19a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Pengetahuan, keterampilan, dan kepercayaan diri</label>
+                        <input type="radio" name="q19" id="q19b" value="b" class="hidden"><label for="q19b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Uang, tabungan, dan investasi</label>
+                        <input type="radio" name="q19" id="q19c" value="c" class="hidden"><label for="q19c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Bank, pasar modal, dan asuransi</label>
+                        <input type="radio" name="q19" id="q19d" value="d" class="hidden"><label for="q19d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Pendapatan, pengeluaran, dan utang</label>
+                    </div>
+                </div>
+
+                <!-- Soal 20 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">20.</span> Berdasarkan Survei OJK 2022, indeks literasi keuangan masyarakat Indonesia adalah...</p>
+                    <div class="space-y-2">
+                        <input type="radio" name="q20" id="q20a" value="a" class="hidden"><label for="q20a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. 38.03%</label>
+                        <input type="radio" name="q20" id="q20b" value="b" class="hidden"><label for="q20b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. 77.19%</label>
+                        <input type="radio" name="q20" id="q20c" value="c" class="hidden"><label for="q20c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. 85.10%</label>
+                        <input type="radio" name="q20" id="q20d" value="d" class="hidden"><label for="q20d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. 50.00%</label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== BAGIAN B: PILIHAN GANDA KOMPLEKS ==================== -->
+        <section>
+            <div class="section-badge rounded-xl p-4 mb-6 flex items-center justify-between">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-luxury-gold">Bagian B</h2>
+                    <p class="text-sm text-gray-400">Pilihan Ganda Kompleks · 10 Soal · @2 poin</p>
+                </div>
+                <div class="text-right">
+                    <div class="text-3xl font-bold text-luxury-gold">10</div>
+                    <div class="text-xs text-gray-400 uppercase">Soal</div>
+                </div>
+            </div>
+
+            <div class="content-card rounded-2xl p-4 md:p-6 mb-6">
+                <p class="text-sm text-luxury-goldLight font-medium flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Pilih <strong>SEMUA jawaban yang benar</strong> untuk setiap soal.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+
+                <!-- Soal 21 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">21.</span> Faktor-faktor yang mendorong terjadinya perubahan sosial adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q21" id="q21a" value="a" class="hidden"><label for="q21a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Penemuan baru (inovasi)</label>
+                        <input type="checkbox" name="q21" id="q21b" value="b" class="hidden"><label for="q21b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Pertentangan (konflik) dalam masyarakat</label>
+                        <input type="checkbox" name="q21" id="q21c" value="c" class="hidden"><label for="q21c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Sikap masyarakat yang tertutup</label>
+                        <input type="checkbox" name="q21" id="q21d" value="d" class="hidden"><label for="q21d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Kontak dengan kebudayaan lain</label>
+                    </div>
+                </div>
+
+                <!-- Soal 22 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">22.</span> Ciri-ciri masyarakat modern antara lain...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q22" id="q22a" value="a" class="hidden"><label for="q22a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Berpikir rasional dan ilmiah</label>
+                        <input type="checkbox" name="q22" id="q22b" value="b" class="hidden"><label for="q22b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Berorientasi pada masa depan</label>
+                        <input type="checkbox" name="q22" id="q22c" value="c" class="hidden"><label for="q22c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Mengandalkan kepercayaan mistis</label>
+                        <input type="checkbox" name="q22" id="q22d" value="d" class="hidden"><label for="q22d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Menghargai prestasi dan profesionalisme</label>
+                    </div>
+                </div>
+
+                <!-- Soal 23 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">23.</span> Contoh globalisasi di bidang teknologi adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q23" id="q23a" value="a" class="hidden"><label for="q23a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Penggunaan smartphone di seluruh dunia</label>
+                        <input type="checkbox" name="q23" id="q23b" value="b" class="hidden"><label for="q23b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Internet dan media sosial</label>
+                        <input type="checkbox" name="q23" id="q23c" value="c" class="hidden"><label for="q23c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Tradisi gotong royong</label>
+                        <input type="checkbox" name="q23" id="q23d" value="d" class="hidden"><label for="q23d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Kecerdasan buatan (AI)</label>
+                    </div>
+                </div>
+
+                <!-- Soal 24 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">24.</span> Dampak negatif globalisasi bagi masyarakat Indonesia adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q24" id="q24a" value="a" class="hidden"><label for="q24a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Lunturnya nilai-nilai budaya lokal</label>
+                        <input type="checkbox" name="q24" id="q24b" value="b" class="hidden"><label for="q24b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Gaya hidup konsumtif dan hedonis</label>
+                        <input type="checkbox" name="q24" id="q24c" value="c" class="hidden"><label for="q24c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Meningkatnya kerjasama internasional</label>
+                        <input type="checkbox" name="q24" id="q24d" value="d" class="hidden"><label for="q24d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Ketergantungan pada produk impor</label>
+                    </div>
+                </div>
+
+                <!-- Soal 25 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">25.</span> Fungsi asli uang adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q25" id="q25a" value="a" class="hidden"><label for="q25a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Alat tukar (medium of exchange)</label>
+                        <input type="checkbox" name="q25" id="q25b" value="b" class="hidden"><label for="q25b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Satuan hitung (unit of account)</label>
+                        <input type="checkbox" name="q25" id="q25c" value="c" class="hidden"><label for="q25c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Alat penimbun kekayaan</label>
+                        <input type="checkbox" name="q25" id="q25d" value="d" class="hidden"><label for="q25d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Alat pemindah kekayaan</label>
+                    </div>
+                </div>
+
+                <!-- Soal 26 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">26.</span> Yang termasuk lembaga keuangan non-bank adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q26" id="q26a" value="a" class="hidden"><label for="q26a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Pegadaian</label>
+                        <input type="checkbox" name="q26" id="q26b" value="b" class="hidden"><label for="q26b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Perusahaan asuransi</label>
+                        <input type="checkbox" name="q26" id="q26c" value="c" class="hidden"><label for="q26c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Bank Mandiri</label>
+                        <input type="checkbox" name="q26" id="q26d" value="d" class="hidden"><label for="q26d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Dana pensiun</label>
+                    </div>
+                </div>
+
+                <!-- Soal 27 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">27.</span> Karakteristik masyarakat jaringan (Network Society) meliputi...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q27" id="q27a" value="a" class="hidden"><label for="q27a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Informasi sebagai modal utama</label>
+                        <input type="checkbox" name="q27" id="q27b" value="b" class="hidden"><label for="q27b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Jaringan global tanpa batas</label>
+                        <input type="checkbox" name="q27" id="q27c" value="c" class="hidden"><label for="q27c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Komunikasi real-time</label>
+                        <input type="checkbox" name="q27" id="q27d" value="d" class="hidden"><label for="q27d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Ketergantungan pada tradisi lisan</label>
+                    </div>
+                </div>
+
+                <!-- Soal 28 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">28.</span> Prinsip etika digital (netiquette) yang benar adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q28" id="q28a" value="a" class="hidden"><label for="q28a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Mengingat ada manusia di balik layar</label>
+                        <input type="checkbox" name="q28" id="q28b" value="b" class="hidden"><label for="q28b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Menghormati privasi orang lain</label>
+                        <input type="checkbox" name="q28" id="q28c" value="c" class="hidden"><label for="q28c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Menyebarkan informasi pribadi tanpa izin</label>
+                        <input type="checkbox" name="q28" id="q28d" value="d" class="hidden"><label for="q28d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Menghormati hak cipta</label>
+                    </div>
+                </div>
+
+                <!-- Soal 29 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">29.</span> Alat pembayaran modern yang diakui Bank Indonesia adalah...</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q29" id="q29a" value="a" class="hidden"><label for="q29a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. QRIS</label>
+                        <input type="checkbox" name="q29" id="q29b" value="b" class="hidden"><label for="q29b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. E-Wallet (GoPay, OVO, DANA)</label>
+                        <input type="checkbox" name="q29" id="q29c" value="c" class="hidden"><label for="q29c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Mobile banking</label>
+                        <input type="checkbox" name="q29" id="q29d" value="d" class="hidden"><label for="q29d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Uang kripto (Bitcoin)</label>
+                    </div>
+                </div>
+
+                <!-- Soal 30 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">30.</span> Mengapa literasi finansial penting bagi remaja?</p>
+                    <div class="space-y-2">
+                        <input type="checkbox" name="q30" id="q30a" value="a" class="hidden"><label for="q30a" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">A. Menghindari jeratan utang dan pinjaman ilegal</label>
+                        <input type="checkbox" name="q30" id="q30b" value="b" class="hidden"><label for="q30b" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">B. Membangun kebiasaan menabung sejak dini</label>
+                        <input type="checkbox" name="q30" id="q30c" value="c" class="hidden"><label for="q30c" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">C. Agar cepat kaya raya</label>
+                        <input type="checkbox" name="q30" id="q30d" value="d" class="hidden"><label for="q30d" class="option-label block p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300">D. Menghindari penipuan finansial</label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== BAGIAN C: BENAR / SALAH ==================== -->
+        <section>
+            <div class="section-badge rounded-xl p-4 mb-6 flex items-center justify-between">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-luxury-gold">Bagian C</h2>
+                    <p class="text-sm text-gray-400">Benar / Salah · 10 Soal · @1 poin</p>
+                </div>
+                <div class="text-right">
+                    <div class="text-3xl font-bold text-luxury-gold">10</div>
+                    <div class="text-xs text-gray-400 uppercase">Soal</div>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+
+                <!-- Soal 31 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">31.</span> Perubahan sosial adalah perubahan pada lembaga kemasyarakatan yang memengaruhi sistem sosial, nilai, sikap, dan pola perilaku.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q31" id="q31b" value="benar" class="hidden"><label for="q31b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q31" id="q31s" value="salah" class="hidden"><label for="q31s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 32 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">32.</span> Modernisasi selalu diikuti oleh westernisasi (peniruan gaya hidup Barat).</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q32" id="q32b" value="benar" class="hidden"><label for="q32b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q32" id="q32s" value="salah" class="hidden"><label for="q32s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 33 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">33.</span> Globalisasi hanya berdampak pada bidang ekonomi, tidak pada budaya dan politik.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q33" id="q33b" value="benar" class="hidden"><label for="q33b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q33" id="q33s" value="salah" class="hidden"><label for="q33s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 34 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">34.</span> Kearifan lokal adalah pengetahuan, nilai, dan praktik yang berkembang turun-temurun dalam suatu masyarakat.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q34" id="q34b" value="benar" class="hidden"><label for="q34b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q34" id="q34s" value="salah" class="hidden"><label for="q34s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 35 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">35.</span> Uang giral adalah uang yang diterbitkan oleh Bank Indonesia dalam bentuk logam dan kertas.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q35" id="q35b" value="benar" class="hidden"><label for="q35b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q35" id="q35s" value="salah" class="hidden"><label for="q35s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 36 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">36.</span> Bank Syariah beroperasi berdasarkan prinsip bagi hasil dan bebas dari riba.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q36" id="q36b" value="benar" class="hidden"><label for="q36b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q36" id="q36s" value="salah" class="hidden"><label for="q36s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 37 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">37.</span> Konsep Network Society diperkenalkan oleh sosiolog Max Weber.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q37" id="q37b" value="benar" class="hidden"><label for="q37b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q37" id="q37s" value="salah" class="hidden"><label for="q37s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 38 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">38.</span> Jejak digital bersifat permanen dan sulit dihapus sepenuhnya dari internet.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q38" id="q38b" value="benar" class="hidden"><label for="q38b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q38" id="q38s" value="salah" class="hidden"><label for="q38s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 39 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">39.</span> QRIS adalah standar kode QR nasional yang memungkinkan satu kode untuk semua aplikasi pembayaran.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q39" id="q39b" value="benar" class="hidden"><label for="q39b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q39" id="q39s" value="salah" class="hidden"><label for="q39s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+                <!-- Soal 40 -->
+                <div class="question-card rounded-xl p-6">
+                    <p class="font-semibold text-white mb-4"><span class="text-luxury-gold">40.</span> Berdasarkan survei OJK 2022, indeks literasi keuangan Indonesia sudah mencapai 100%.</p>
+                    <div class="flex gap-3">
+                        <input type="radio" name="q40" id="q40b" value="benar" class="hidden"><label for="q40b" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">BENAR</label>
+                        <input type="radio" name="q40" id="q40s" value="salah" class="hidden"><label for="q40s" class="option-label flex-1 text-center p-3 rounded-lg border border-luxury-gold/20 text-sm text-gray-300 font-semibold">SALAH</label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== BAGIAN D: MENJODOHKAN ==================== -->
+        <section>
+            <div class="section-badge rounded-xl p-4 mb-6 flex items-center justify-between">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-luxury-gold">Bagian D</h2>
+                    <p class="text-sm text-gray-400">Menjodohkan · 10 Soal · @1 poin</p>
+                </div>
+                <div class="text-right">
+                    <div class="text-3xl font-bold text-luxury-gold">10</div>
+                    <div class="text-xs text-gray-400 uppercase">Soal</div>
+                </div>
+            </div>
+
+            <div class="content-card rounded-2xl p-4 md:p-6 mb-6">
+                <p class="text-sm text-luxury-goldLight font-medium flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Pasangkan <strong>konsep di sebelah kiri</strong> dengan <strong>penjelasan yang tepat</strong> di sebelah kanan.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+
+                <!-- Soal 41 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">41.</span>
+                            <span class="text-white font-medium ml-2">Revolusi</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q41">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Perubahan cepat menyangkut dasar pokok masyarakat</option>
+                            <option value="b">Perubahan lambat tanpa rencana</option>
+                            <option value="c">Perubahan kecil yang tidak membawa pengaruh berarti</option>
+                            <option value="d">Perubahan yang direncanakan oleh agen perubahan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 42 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">42.</span>
+                            <span class="text-white font-medium ml-2">Evolusi</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q42">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Perubahan cepat menyangkut dasar pokok masyarakat</option>
+                            <option value="b">Perubahan lambat tanpa rencana</option>
+                            <option value="c">Perubahan kecil yang tidak membawa pengaruh berarti</option>
+                            <option value="d">Perubahan yang direncanakan oleh agen perubahan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 43 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">43.</span>
+                            <span class="text-white font-medium ml-2">Modernisasi</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q43">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Proses menuju masyarakat yang lebih rasional dan ilmiah</option>
+                            <option value="b">Proses integrasi antarbangsa di seluruh dunia</option>
+                            <option value="c">Pengetahuan lokal yang berkembang turun-temurun</option>
+                            <option value="d">Alat tukar yang diterima secara umum</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 44 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">44.</span>
+                            <span class="text-white font-medium ml-2">Globalisasi</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q44">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Proses menuju masyarakat yang lebih rasional dan ilmiah</option>
+                            <option value="b">Proses integrasi antarbangsa di seluruh dunia</option>
+                            <option value="c">Pengetahuan lokal yang berkembang turun-temurun</option>
+                            <option value="d">Alat tukar yang diterima secara umum</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 45 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">45.</span>
+                            <span class="text-white font-medium ml-2">Kearifan Lokal</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q45">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Proses menuju masyarakat yang lebih rasional dan ilmiah</option>
+                            <option value="b">Proses integrasi antarbangsa di seluruh dunia</option>
+                            <option value="c">Pengetahuan lokal yang berkembang turun-temurun</option>
+                            <option value="d">Alat tukar yang diterima secara umum</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 46 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">46.</span>
+                            <span class="text-white font-medium ml-2">Uang</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q46">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Lembaga yang menjaga kestabilan nilai Rupiah</option>
+                            <option value="b">Alat tukar yang diterima secara umum</option>
+                            <option value="c">Lembaga keuangan berbasis asas kekeluargaan</option>
+                            <option value="d">Tempat perdagangan saham dan obligasi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 47 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">47.</span>
+                            <span class="text-white font-medium ml-2">Bank Indonesia</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q47">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Lembaga yang menjaga kestabilan nilai Rupiah</option>
+                            <option value="b">Alat tukar yang diterima secara umum</option>
+                            <option value="c">Lembaga keuangan berbasis asas kekeluargaan</option>
+                            <option value="d">Tempat perdagangan saham dan obligasi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 48 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">48.</span>
+                            <span class="text-white font-medium ml-2">Koperasi</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q48">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Lembaga yang menjaga kestabilan nilai Rupiah</option>
+                            <option value="b">Alat tukar yang diterima secara umum</option>
+                            <option value="c">Lembaga keuangan berbasis asas kekeluargaan</option>
+                            <option value="d">Tempat perdagangan saham dan obligasi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 49 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">49.</span>
+                            <span class="text-white font-medium ml-2">Bursa Efek Indonesia</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q49">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Lembaga yang menjaga kestabilan nilai Rupiah</option>
+                            <option value="b">Alat tukar yang diterima secara umum</option>
+                            <option value="c">Lembaga keuangan berbasis asas kekeluargaan</option>
+                            <option value="d">Tempat perdagangan saham dan obligasi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Soal 50 -->
+                <div class="question-card rounded-xl p-5">
+                    <div class="flex flex-col md:flex-row md:items-center gap-3">
+                        <div class="flex-1">
+                            <span class="text-luxury-gold font-bold">50.</span>
+                            <span class="text-white font-medium ml-2">Literasi Finansial</span>
+                        </div>
+                        <select class="match-select w-full md:w-64" name="q50">
+                            <option value="">-- Pilih penjelasan --</option>
+                            <option value="a">Aturan sopan di dunia maya</option>
+                            <option value="b">Pengetahuan & keterampilan mengelola keuangan</option>
+                            <option value="c">Standar kode QR nasional</option>
+                            <option value="d">Konsep masyarakat yang terhubung melalui jaringan digital</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== TOMBOL PERIKSA & HASIL ==================== -->
+        <section class="content-card rounded-2xl p-8 text-center sticky bottom-4 z-40 shadow-luxury">
+            <button onclick="checkAnswers()" class="px-10 py-4 bg-luxury-gold text-luxury-900 font-bold rounded-lg shadow-luxury hover:bg-luxury-goldLight transition-all duration-300 text-lg">
+                ✨ Periksa Jawaban
+            </button>
+            <button onclick="resetAll()" class="ml-3 px-8 py-4 border border-luxury-gold/50 text-luxury-gold font-semibold rounded-lg hover:bg-luxury-gold/10 transition-all duration-300">
+                Reset
+            </button>
+
+            <!-- Hasil Skor -->
+            <div id="scoreResult" class="hidden mt-8">
+                <div class="border-t border-luxury-gold/20 pt-6">
+                    <h3 class="font-serif text-2xl font-bold text-luxury-gold mb-4">Hasil Ujian Anda</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+                        <div class="bg-luxury-900/60 p-4 rounded-xl">
+                            <div class="text-xs text-gray-400 uppercase tracking-wider">Bagian A</div>
+                            <div class="text-2xl font-bold text-luxury-goldLight" id="scoreA">0/20</div>
+                        </div>
+                        <div class="bg-luxury-900/60 p-4 rounded-xl">
+                            <div class="text-xs text-gray-400 uppercase tracking-wider">Bagian B</div>
+                            <div class="text-2xl font-bold text-luxury-goldLight" id="scoreB">0/20</div>
+                        </div>
+                        <div class="bg-luxury-900/60 p-4 rounded-xl">
+                            <div class="text-xs text-gray-400 uppercase tracking-wider">Bagian C</div>
+                            <div class="text-2xl font-bold text-luxury-goldLight" id="scoreC">0/10</div>
+                        </div>
+                        <div class="bg-luxury-900/60 p-4 rounded-xl">
+                            <div class="text-xs text-gray-400 uppercase tracking-wider">Bagian D</div>
+                            <div class="text-2xl font-bold text-luxury-goldLight" id="scoreD">0/10</div>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-br from-luxury-gold/20 to-transparent p-6 rounded-xl border border-luxury-gold/40">
+                        <div class="text-sm text-gray-300 uppercase tracking-wider mb-2">Total Skor</div>
+                        <div class="score-display text-6xl font-bold" id="totalScore">0</div>
+                        <div class="text-sm text-gray-400 mt-2">dari 100 poin</div>
+                        <div class="mt-4 text-lg font-semibold text-luxury-goldLight" id="gradeText"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KUNCI JAWABAN ==================== -->
+        <section id="answerKey" class="hidden">
+            <div class="section-badge rounded-xl p-4 mb-6 flex items-center justify-between">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-luxury-gold">📋 Kunci Jawaban</h2>
+                    <p class="text-sm text-gray-400">Pelajari kembali jawaban yang benar</p>
+                </div>
+            </div>
+
+            <div class="content-card rounded-2xl p-6 md:p-8 space-y-6">
+                
+                <div>
+                    <h3 class="font-serif text-xl font-semibold text-luxury-goldLight mb-3">Bagian A — Pilihan Ganda</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-sm">
+                        <div><span class="text-luxury-gold font-bold">1.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">2.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">3.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">4.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">5.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">6.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">7.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">8.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">9.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">10.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">11.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">12.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">13.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">14.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">15.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">16.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">17.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">18.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">19.</span> A</div>
+                        <div><span class="text-luxury-gold font-bold">20.</span> B</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-serif text-xl font-semibold text-luxury-goldLight mb-3">Bagian B — Pilihan Ganda Kompleks</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-2 text-sm">
+                        <div><span class="text-luxury-gold font-bold">21.</span> A, B, D</div>
+                        <div><span class="text-luxury-gold font-bold">22.</span> A, B, D</div>
+                        <div><span class="text-luxury-gold font-bold">23.</span> A, B, D</div>
+                        <div><span class="text-luxury-gold font-bold">24.</span> A, B, D</div>
+                        <div><span class="text-luxury-gold font-bold">25.</span> A, B</div>
+                        <div><span class="text-luxury-gold font-bold">26.</span> A, B, D</div>
+                        <div><span class="text-luxury-gold font-bold">27.</span> A, B, C</div>
+                        <div><span class="text-luxury-gold font-bold">28.</span> A, B, D</div>
+                        <div><span class="text-luxury-gold font-bold">29.</span> A, B, C</div>
+                        <div><span class="text-luxury-gold font-bold">30.</span> A, B, D</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-serif text-xl font-semibold text-luxury-goldLight mb-3">Bagian C — Benar / Salah</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-2 text-sm">
+                        <div><span class="text-luxury-gold font-bold">31.</span> BENAR</div>
+                        <div><span class="text-luxury-gold font-bold">32.</span> SALAH</div>
+                        <div><span class="text-luxury-gold font-bold">33.</span> SALAH</div>
+                        <div><span class="text-luxury-gold font-bold">34.</span> BENAR</div>
+                        <div><span class="text-luxury-gold font-bold">35.</span> SALAH</div>
+                        <div><span class="text-luxury-gold font-bold">36.</span> BENAR</div>
+                        <div><span class="text-luxury-gold font-bold">37.</span> SALAH</div>
+                        <div><span class="text-luxury-gold font-bold">38.</span> BENAR</div>
+                        <div><span class="text-luxury-gold font-bold">39.</span> BENAR</div>
+                        <div><span class="text-luxury-gold font-bold">40.</span> SALAH</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-serif text-xl font-semibold text-luxury-goldLight mb-3">Bagian D — Menjodohkan</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-2 text-sm">
+                        <div><span class="text-luxury-gold font-bold">41.</span> A</div>
+                        <div><span class="text-luxury-gold font-bold">42.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">43.</span> A</div>
+                        <div><span class="text-luxury-gold font-bold">44.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">45.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">46.</span> B</div>
+                        <div><span class="text-luxury-gold font-bold">47.</span> A</div>
+                        <div><span class="text-luxury-gold font-bold">48.</span> C</div>
+                        <div><span class="text-luxury-gold font-bold">49.</span> D</div>
+                        <div><span class="text-luxury-gold font-bold">50.</span> B</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8 border-t border-luxury-gold/20">
+            <a href="15.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg border border-luxury-gold/30 hover:bg-luxury-gold/10 transition-all duration-300 w-full sm:w-auto justify-center">
+                <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                <div class="text-left">
+                    <span class="block text-xs text-gray-400 uppercase tracking-wider">Sebelumnya</span>
+                    <span class="block text-sm font-semibold text-white">Pertemuan 15</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="px-6 py-3 rounded-lg bg-luxury-gold text-luxury-900 hover:bg-luxury-goldLight transition-all duration-300 text-sm font-semibold shadow-luxury">
+                Kembali ke Beranda
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/20 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="font-serif text-2xl font-bold gold-gradient-text mb-4">IPS Kelas IX</h3>
+            <p class="text-gray-400 text-sm mb-6 max-w-md mx-auto">
+                Dikembangkan oleh <strong class="text-luxury-gold">Ilham Aziz, S.Pd</strong><br>
+                MTsN 10 Agam | ilhamaziz1959@gmail.com
+            </p>
+            <div class="border-t border-luxury-gold/10 pt-6">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2024 Hak Cipta Dilindungi. Ujian ini ditujukan untuk keperluan pembelajaran.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Kunci Jawaban
+        const answers = {
+            // Bagian A: Pilihan Ganda (20 soal)
+            pg: {
+                q1: 'b', q2: 'b', q3: 'b', q4: 'c', q5: 'c',
+                q6: 'b', q7: 'c', q8: 'b', q9: 'b', q10: 'b',
+                q11: 'c', q12: 'b', q13: 'b', q14: 'c', q15: 'c',
+                q16: 'b', q17: 'c', q18: 'b', q19: 'a', q20: 'b'
+            },
+            // Bagian B: Pilihan Ganda Kompleks (10 soal)
+            pgc: {
+                q21: ['a', 'b', 'd'], q22: ['a', 'b', 'd'], q23: ['a', 'b', 'd'],
+                q24: ['a', 'b', 'd'], q25: ['a', 'b'], q26: ['a', 'b', 'd'],
+                q27: ['a', 'b', 'c'], q28: ['a', 'b', 'd'], q29: ['a', 'b', 'c'],
+                q30: ['a', 'b', 'd']
+            },
+            // Bagian C: Benar/Salah (10 soal)
+            bs: {
+                q31: 'benar', q32: 'salah', q33: 'salah', q34: 'benar', q35: 'salah',
+                q36: 'benar', q37: 'salah', q38: 'benar', q39: 'benar', q40: 'salah'
+            },
+            // Bagian D: Menjodohkan (10 soal)
+            match: {
+                q41: 'a', q42: 'b', q43: 'a', q44: 'b', q45: 'c',
+                q46: 'b', q47: 'a', q48: 'c', q49: 'd', q50: 'b'
+            }
+        };
+
+        function checkAnswers() {
+            let scoreA = 0, scoreB = 0, scoreC = 0, scoreD = 0;
+
+            // Bagian A: Pilihan Ganda
+            for (let i = 1; i <= 20; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                const labels = document.querySelectorAll(`input[name="q${i}"] + label`);
+                labels.forEach(l => l.classList.remove('correct-answer', 'wrong-answer'));
+                
+                if (selected) {
+                    if (selected.value === answers.pg[`q${i}`]) {
+                        scoreA++;
+                        selected.nextElementSibling.classList.add('correct-answer');
+                    } else {
+                        selected.nextElementSibling.classList.add('wrong-answer');
+                        // Tampilkan jawaban benar
+                        const correctLabel = document.querySelector(`input[name="q${i}"][value="${answers.pg[`q${i}`]}"] + label`);
+                        if (correctLabel) correctLabel.classList.add('correct-answer');
+                    }
+                } else {
+                    const correctLabel = document.querySelector(`input[name="q${i}"][value="${answers.pg[`q${i}`]}"] + label`);
+                    if (correctLabel) correctLabel.classList.add('correct-answer');
+                }
+            }
+
+            // Bagian B: Pilihan Ganda Kompleks
+            for (let i = 21; i <= 30; i++) {
+                const selected = Array.from(document.querySelectorAll(`input[name="q${i}"]:checked`)).map(c => c.value);
+                const labels = document.querySelectorAll(`input[name="q${i}"] + label`);
+                labels.forEach(l => l.classList.remove('correct-answer', 'wrong-answer'));
+                
+                const correct = answers.pgc[`q${i}`];
+                const isCorrect = selected.length === correct.length && selected.every(v => correct.includes(v));
+                
+                if (isCorrect) {
+                    scoreB += 2;
+                    selected.forEach(v => {
+                        const label = document.querySelector(`input[name="q${i}"][value="${v}"] + label`);
+                        if (label) label.classList.add('correct-answer');
+                    });
+                } else {
+                    // Tandai yang salah
+                    selected.forEach(v => {
+                        const label = document.querySelector(`input[name="q${i}"][value="${v}"] + label`);
+                        if (label) {
+                            if (correct.includes(v)) label.classList.add('correct-answer');
+                            else label.classList.add('wrong-answer');
+                        }
+                    });
+                    // Tampilkan jawaban benar
+                    correct.forEach(v => {
+                        const label = document.querySelector(`input[name="q${i}"][value="${v}"] + label`);
+                        if (label && !selected.includes(v)) label.classList.add('correct-answer');
+                    });
+                }
+            }
+
+            // Bagian C: Benar/Salah
+            for (let i = 31; i <= 40; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                const labels = document.querySelectorAll(`input[name="q${i}"] + label`);
+                labels.forEach(l => l.classList.remove('correct-answer', 'wrong-answer'));
+                
+                if (selected) {
+                    if (selected.value === answers.bs[`q${i}`]) {
+                        scoreC++;
+                        selected.nextElementSibling.classList.add('correct-answer');
+                    } else {
+                        selected.nextElementSibling.classList.add('wrong-answer');
+                        const correctLabel = document.querySelector(`input[name="q${i}"][value="${answers.bs[`q${i}`]}"] + label`);
+                        if (correctLabel) correctLabel.classList.add('correct-answer');
+                    }
+                } else {
+                    const correctLabel = document.querySelector(`input[name="q${i}"][value="${answers.bs[`q${i}`]}"] + label`);
+                    if (correctLabel) correctLabel.classList.add('correct-answer');
+                }
+            }
+
+            // Bagian D: Menjodohkan
+            for (let i = 41; i <= 50; i++) {
+                const select = document.querySelector(`select[name="q${i}"]`);
+                if (select.value === answers.match[`q${i}`]) {
+                    scoreD++;
+                    select.style.borderColor = '#22c55e';
+                    select.style.background = 'rgba(34, 197, 94, 0.15)';
+                } else {
+                    select.style.borderColor = '#ef4444';
+                    select.style.background = 'rgba(239, 68, 68, 0.15)';
+                }
+            }
+
+            const total = scoreA + scoreB + scoreC + scoreD;
+
+            // Tampilkan hasil
+            document.getElementById('scoreA').textContent = `${scoreA}/20`;
+            document.getElementById('scoreB').textContent = `${scoreB}/20`;
+            document.getElementById('scoreC').textContent = `${scoreC}/10`;
+            document.getElementById('scoreD').textContent = `${scoreD}/10`;
+            document.getElementById('totalScore').textContent = total;
+
+            let grade = '';
+            if (total >= 90) grade = '🏆 LUAR BIASA! Anda menguasai materi dengan sangat baik.';
+            else if (total >= 80) grade = '✨ SANGAT BAIK! Pemahaman Anda sangat solid.';
+            else if (total >= 70) grade = '👍 BAIK. Terus tingkatkan pemahaman Anda.';
+            else if (total >= 60) grade = '📚 CUKUP. Pelajari kembali materi yang belum dikuasai.';
+            else grade = '💪 PERLU BELAJAR LAGI. Jangan menyerah, ulangi materi dari awal!';
+            
+            document.getElementById('gradeText').textContent = grade;
+
+            document.getElementById('scoreResult').classList.remove('hidden');
+            document.getElementById('answerKey').classList.remove('hidden');
+
+            // Scroll ke hasil
+            document.getElementById('scoreResult').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function resetAll() {
+            // Reset semua radio dan checkbox
+            document.querySelectorAll('input[type="radio"], input[type="checkbox"]').forEach(el => el.checked = false);
+            document.querySelectorAll('select').forEach(el => {
+                el.selectedIndex = 0;
+                el.style.borderColor = '';
+                el.style.background = '';
+            });
+            document.querySelectorAll('.option-label').forEach(el => el.classList.remove('correct-answer', 'wrong-answer'));
+            document.getElementById('scoreResult').classList.add('hidden');
+            document.getElementById('answerKey').classList.add('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>

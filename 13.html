@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 13: Etika Digital | IPS Kelas IX</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display (Luxury) & Inter (Modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom Config for Luxury Theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                            gold: '#d4af37',
+                            goldLight: '#f3e5ab',
+                            cream: '#f8f5f2',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 40px -10px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .content-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        .content-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-2px);
+        }
+        .principle-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.3s ease;
+        }
+        .principle-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            background: rgba(15, 23, 42, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-luxury-900 text-luxury-cream antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-luxury-900/90 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-xl font-bold gold-gradient-text">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-4">
+                    <span class="text-sm text-gray-400">IPS Kelas IX Semester 1</span>
+                    <span class="h-4 w-px bg-luxury-gold/30"></span>
+                    <span class="text-sm font-semibold text-luxury-gold">Pertemuan 13</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 border border-luxury-gold/40 rounded-full bg-luxury-gold/10 backdrop-blur-sm">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase">Sub Materi: Interaksi Masyarakat Abad 21</span>
+        </div>
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            Etika <span class="gold-gradient-text">Digital</span><br>
+            Penerapan Prinsip Interaksi
+        </h1>
+        <p class="text-lg text-gray-400 max-w-3xl mx-auto font-light leading-relaxed">
+            Memahami dan menerapkan prinsip-prinsip interaksi yang sehat, sopan, dan bertanggung jawab di dunia maya — membangun ruang digital yang beradab dan bermartabat.
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 space-y-8">
+
+        <!-- Section 1: Pengertian Interaksi Digital -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">1</span>
+                Pengertian Interaksi di Dunia Digital
+            </h2>
+            <div class="space-y-4 text-gray-300 font-light leading-relaxed">
+                <p>
+                    <strong class="text-white">Interaksi digital</strong> adalah proses komunikasi dan hubungan timbal balik antara individu atau kelompok yang terjadi melalui media teknologi — seperti media sosial, aplikasi pesan, forum online, dan platform e-commerce.
+                </p>
+                <p>
+                    Berbeda dengan interaksi tatap muka, interaksi digital memiliki karakteristik unik: <strong class="text-luxury-goldLight">anonimitas</strong> (bisa menggunakan nama samaran), <strong class="text-luxury-goldLight">asinkron</strong> (tidak harus terjadi secara langsung), dan <strong class="text-luxury-goldLight">jejak digital</strong> (setiap aktivitas terekam dan dapat dilihat kembali).
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Prinsip-Prinsip Etika Digital -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">2</span>
+                Prinsip-Prinsip Etika Digital (Netiquette)
+            </h2>
+            <p class="text-gray-300 font-light mb-6">
+                <strong class="text-luxury-goldLight">Netiquette</strong> (Network Etiquette) adalah aturan tidak tertulis yang mengatur perilaku sopan dan bertanggung jawab di dunia maya. Berikut prinsip-prinsip utamanya:
+            </p>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">1. Ingat Manusia di Balik Layar</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Setiap akun adalah manusia nyata dengan perasaan. Jangan menulis sesuatu yang tidak akan Anda katakan secara langsung.</p>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">2. Hormati Privasi Orang Lain</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Jangan menyebarkan informasi pribadi orang lain tanpa izin. Lindungi data diri Anda sendiri dengan bijak.</p>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">3. Berikan Konten Berkualitas</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Pastikan informasi yang dibagikan akurat, bermanfaat, dan tidak mengandung hoaks atau ujaran kebencian.</p>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">4. Jaga Keamanan Akun</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Gunakan kata sandi kuat, aktifkan verifikasi dua faktor, dan jangan membagikan informasi login kepada siapa pun.</p>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">5. Hormati Hak Cipta</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Cantumkan sumber ketika mengutip karya orang lain. Jangan mengklaim konten orang lain sebagai milik Anda.</p>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">6. Bijak dalam Berdebat</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Perbedaan pendapat adalah hal wajar. Berdiskusi dengan argumen logis, bukan emosi atau serangan pribadi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Penerapan dalam Berbagai Konteks -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">3</span>
+                Penerapan dalam Berbagai Konteks Digital
+            </h2>
+            <div class="space-y-4">
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">Media Sosial (Facebook, Instagram, TikTok)</h4>
+                            <ul class="text-sm text-gray-400 font-light space-y-1">
+                                <li>• Jangan memposting foto/video orang lain tanpa izin</li>
+                                <li>• Hindari konten provokatif, SARA, atau body shaming</li>
+                                <li>• Laporkan akun yang melakukan bullying atau penipuan</li>
+                                <li>• Gunakan fitur "Close Friends" untuk konten privat</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">E-Commerce & Marketplace</h4>
+                            <ul class="text-sm text-gray-400 font-light space-y-1">
+                                <li>• Berikan ulasan jujur dan konstruktif, bukan untuk menjatuhkan penjual</li>
+                                <li>• Jangan melakukan penipuan atau manipulasi rating</li>
+                                <li>• Hormati kebijakan pengembalian barang dan garansi</li>
+                                <li>• Lindungi data pembayaran dan jangan membagikan OTP</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">Forum Online & Grup Diskusi</h4>
+                            <ul class="text-sm text-gray-400 font-light space-y-1">
+                                <li>• Baca aturan grup sebelum memposting (no spam, no SARA)</li>
+                                <li>• Gunakan bahasa yang sopan dan hindari ALL CAPS</li>
+                                <li>• Berikan kredit kepada sumber informasi</li>
+                                <li>• Jangan melakukan doxxing (menyebarkan data pribadi orang lain)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="principle-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-white mb-2">Dunia Kerja & Profesional (LinkedIn)</h4>
+                            <ul class="text-sm text-gray-400 font-light space-y-1">
+                                <li>• Jaga profesionalisme dalam setiap interaksi</li>
+                                <li>• Jangan membagikan informasi rahasia perusahaan</li>
+                                <li>• Berikan rekomendasi dan endorsement yang jujur</li>
+                                <li>• Hormati batasan waktu — jangan menghubungi di luar jam kerja</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Tantangan & Solusi -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury bg-gradient-to-br from-luxury-gold/10 to-transparent">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">4</span>
+                Tantangan Etika Digital & Solusinya
+            </h2>
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-lg font-semibold text-red-400 mb-3">⚠️ Tantangan</h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-red-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Cyberbullying</h4>
+                            <p class="text-xs text-gray-400 font-light">Perundungan online yang dapat menyebabkan trauma psikologis, bahkan depresi dan bunuh diri.</p>
+                        </div>
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-red-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Hoaks & Disinformasi</h4>
+                            <p class="text-xs text-gray-400 font-light">Penyebaran berita palsu yang memicu kepanikan, polarisasi, dan konflik sosial.</p>
+                        </div>
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-red-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Kecanduan Gadget</h4>
+                            <p class="text-xs text-gray-400 font-light">Penggunaan berlebihan yang mengganggu produktivitas, kesehatan, dan hubungan sosial nyata.</p>
+                        </div>
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-red-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Pencurian Identitas</h4>
+                            <p class="text-xs text-gray-400 font-light">Penyalahgunaan data pribadi untuk penipuan, pinjaman ilegal, atau kejahatan lainnya.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold text-green-400 mb-3">✓ Solusi & Pencegahan</h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-green-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Literasi Digital</h4>
+                            <p class="text-xs text-gray-400 font-light">Edukasi berkelanjutan tentang cara mengenali hoaks, melindungi privasi, dan berinteraksi bijak.</p>
+                        </div>
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-green-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Regulasi & Penegakan Hukum</h4>
+                            <p class="text-xs text-gray-400 font-light">UU ITE dan peraturan perlindungan data pribadi yang ditegakkan secara adil dan transparan.</p>
+                        </div>
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-green-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Digital Wellbeing</h4>
+                            <p class="text-xs text-gray-400 font-light">Fitur screen time, mode fokus, dan batasan notifikasi untuk menjaga keseimbangan hidup digital.</p>
+                        </div>
+                        <div class="bg-luxury-900/80 p-4 rounded-lg border border-green-400/20">
+                            <h4 class="font-semibold text-white text-sm mb-1">Verifikasi Dua Faktor (2FA)</h4>
+                            <p class="text-xs text-gray-400 font-light">Mengaktifkan lapisan keamanan tambahan untuk mencegah akses tidak sah ke akun.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Jejak Digital -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">5</span>
+                Jejak Digital: Warisan Abadi di Dunia Maya
+            </h2>
+            <div class="space-y-4 text-gray-300 font-light leading-relaxed">
+                <p>
+                    Setiap postingan, komentar, like, dan share yang Anda buat di internet membentuk <strong class="text-luxury-goldLight">jejak digital</strong> — rekam jejak yang dapat dilihat oleh siapa saja, termasuk calon universitas, perusahaan, dan pasangan hidup di masa depan.
+                </p>
+                <p>
+                    Jejak digital bersifat <strong class="text-luxury-goldLight">permanen</strong> — bahkan setelah Anda menghapusnya, salinan mungkin masih tersimpan di server atau tangkapan layar orang lain. Oleh karena itu:
+                </p>
+                <ul class="space-y-2 ml-6">
+                    <li class="flex gap-3">
+                        <span class="text-luxury-gold font-bold">•</span>
+                        <span>Berpikir dua kali sebelum memposting — apakah ini sesuatu yang ingin Anda tampilkan di CV?</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-luxury-gold font-bold">•</span>
+                        <span>Gunakan pengaturan privasi untuk mengontrol siapa yang dapat melihat konten Anda</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-luxury-gold font-bold">•</span>
+                        <span>Secara berkala, tinjau dan hapus konten lama yang tidak lagi relevan atau berisiko</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Kesimpulan -->
+        <section class="text-center py-8">
+            <div class="inline-block border-l-4 border-luxury-gold pl-6 text-left max-w-3xl">
+                <p class="font-serif text-xl md:text-2xl italic text-luxury-goldLight mb-2">
+                    "Dunia digital bukanlah ruang tanpa hukum — ia adalah cerminan karakter kita. Etika digital bukan tentang membatasi kebebasan, melainkan membangun ruang yang aman, hormat, dan bermartabat untuk semua."
+                </p>
+                <p class="text-sm text-gray-400 font-medium">— Ilham Aziz, S.Pd</p>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8 border-t border-luxury-gold/20">
+            <a href="12.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg border border-luxury-gold/30 hover:bg-luxury-gold/10 transition-all duration-300 w-full sm:w-auto justify-center">
+                <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                <div class="text-left">
+                    <span class="block text-xs text-gray-400 uppercase tracking-wider">Sebelumnya</span>
+                    <span class="block text-sm font-semibold text-white">Pertemuan 12</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="px-6 py-3 rounded-lg bg-luxury-gold/10 text-luxury-gold border border-luxury-gold/30 hover:bg-luxury-gold hover:text-luxury-900 transition-all duration-300 text-sm font-semibold">
+                Daftar Materi
+            </a>
+
+            <a href="14.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg bg-luxury-gold text-luxury-900 hover:bg-luxury-goldLight transition-all duration-300 shadow-luxury w-full sm:w-auto justify-center">
+                <div class="text-right">
+                    <span class="block text-xs text-luxury-900/70 uppercase tracking-wider">Selanjutnya</span>
+                    <span class="block text-sm font-bold">Pertemuan 14</span>
+                </div>
+                <svg class="w-5 h-5 text-luxury-900 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/20 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="font-serif text-2xl font-bold gold-gradient-text mb-4">IPS Kelas IX</h3>
+            <p class="text-gray-400 text-sm mb-6 max-w-md mx-auto">
+                Dikembangkan oleh <strong class="text-luxury-gold">Ilham Aziz, S.Pd</strong><br>
+                MTsN 10 Agam | ilhamaziz1959@gmail.com
+            </p>
+            <div class="border-t border-luxury-gold/10 pt-6">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2024 Hak Cipta Dilindungi. Materi ini ditujukan untuk keperluan pembelajaran.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

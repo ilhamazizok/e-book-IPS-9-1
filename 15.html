@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 15: Literasi Finansial | IPS Kelas IX</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display (Luxury) & Inter (Modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom Config for Luxury Theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                            gold: '#d4af37',
+                            goldLight: '#f3e5ab',
+                            cream: '#f8f5f2',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 40px -10px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .content-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        .content-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-2px);
+        }
+        .pillar-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.3s ease;
+        }
+        .pillar-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            background: rgba(15, 23, 42, 0.8);
+        }
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-luxury-900 text-luxury-cream antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-luxury-900/90 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-xl font-bold gold-gradient-text">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-4">
+                    <span class="text-sm text-gray-400">IPS Kelas IX Semester 1</span>
+                    <span class="h-4 w-px bg-luxury-gold/30"></span>
+                    <span class="text-sm font-semibold text-luxury-gold">Pertemuan 15</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 border border-luxury-gold/40 rounded-full bg-luxury-gold/10 backdrop-blur-sm">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase">Sub Materi: Literasi Finansial</span>
+        </div>
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            Cerdas <span class="gold-gradient-text">Finansial</span><br>
+            Fondasi Kesejahteraan Masa Depan
+        </h1>
+        <p class="text-lg text-gray-400 max-w-3xl mx-auto font-light leading-relaxed">
+            Memahami konsep dasar literasi finansial dan mengapa kemampuan mengelola keuangan menjadi keterampilan hidup yang paling krusial di abad ke-21 — bukan hanya untuk menjadi kaya, tetapi untuk hidup bermartabat.
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 space-y-8">
+
+        <!-- Section 1: Pengertian -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">1</span>
+                Konsep Dasar Literasi Finansial
+            </h2>
+            <div class="space-y-4 text-gray-300 font-light leading-relaxed">
+                <p>
+                    <strong class="text-white">Literasi Finansial</strong> (<em>Financial Literacy</em>) adalah seperangkat pengetahuan, keterampilan, dan keyakinan yang memengaruhi sikap dan perilaku individu dalam mengambil keputusan finansial demi mencapai kesejahteraan ekonomi.
+                </p>
+                <p>
+                    Menurut <strong class="text-luxury-goldLight">Otoritas Jasa Keuangan (OJK)</strong>, literasi keuangan mencakup pemahaman tentang:
+                </p>
+                <ul class="space-y-2 ml-6">
+                    <li class="flex gap-3">
+                        <span class="text-luxury-gold font-bold">•</span>
+                        <span><strong class="text-white">Pengetahuan</strong> — memahami produk, lembaga, dan sistem keuangan</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-luxury-gold font-bold">•</span>
+                        <span><strong class="text-white">Keterampilan</strong> — kemampuan mengelola uang, berinvestasi, dan merencanakan masa depan</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="text-luxury-gold font-bold">•</span>
+                        <span><strong class="text-white">Kepercayaan Diri</strong> — keberanian mengambil keputusan finansial yang tepat</span>
+                    </li>
+                </ul>
+                <p class="pt-2">
+                    Singkatnya, literasi finansial bukan sekadar <em>"tahu cara menabung"</em> — ia adalah <strong class="text-luxury-goldLight">kemampuan menyeluruh</strong> untuk membuat uang bekerja untuk Anda, bukan sebaliknya.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Mengapa Penting -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">2</span>
+                Mengapa Literasi Finansial Sangat Penting?
+            </h2>
+            <p class="text-gray-300 font-light mb-6">
+                Di era digital yang penuh dengan godaan konsumtif dan kompleksitas produk keuangan, literasi finansial menjadi <strong class="text-luxury-goldLight">tameng pelindung</strong> bagi setiap individu:
+            </p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Menghindari Jeratan Utang</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Memahami perbedaan utang produktif vs konsumtif, serta mengenali bahaya pinjaman online ilegal dengan bunga mencekik.</p>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Membangun Masa Depan</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Merencanakan pendidikan, rumah, pensiun, dan dana darurat sejak dini — memanfaatkan kekuatan <em>compound interest</em>.</p>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Melawan Inflasi</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Memahami bahwa uang yang hanya disimpan di bawah bantal akan tergerus inflasi — perlu instrumen investasi yang tepat.</p>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Menghindari Penipuan</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Mengenali skema ponzi, investasi bodeng, dan taktik penipuan finansial yang mengincar orang yang kurang literat.</p>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl md:col-span-2">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Kesejahteraan Psikologis</h3>
+                    </div>
+                    <p class="text-sm text-gray-400 font-light">Stres finansial adalah salah satu penyebab utama konflik keluarga dan gangguan mental. Literasi finansial memberikan ketenangan pikiran dan kendali atas hidup.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Data Indonesia -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury bg-gradient-to-br from-luxury-gold/10 to-transparent">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">3</span>
+                Potret Literasi Finansial di Indonesia
+            </h2>
+            <p class="text-gray-300 font-light mb-8">
+                Berdasarkan <strong class="text-luxury-goldLight">Survei Nasional Literasi dan Inklusi Keuangan OJK 2022</strong>, kondisi literasi keuangan masyarakat Indonesia masih menunjukkan tantangan serius:
+            </p>
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="text-center">
+                    <div class="stat-number text-5xl mb-2">77.19%</div>
+                    <p class="text-sm text-gray-400 font-light">Indeks Literasi Keuangan — naik dari 38.03% (2013)</p>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-5xl mb-2">85.10%</div>
+                    <p class="text-sm text-gray-400 font-light">Indeks Inklusi Keuangan — akses terhadap layanan keuangan</p>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-5xl mb-2">-7.91%</div>
+                    <p class="text-sm text-gray-400 font-light">Gap inklusi-literasi — banyak yang menggunakan tapi belum paham</p>
+                </div>
+            </div>
+            <div class="bg-luxury-900/80 p-6 rounded-xl border border-luxury-gold/30">
+                <h3 class="font-semibold text-luxury-goldLight mb-3 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Fakta Penting
+                </h3>
+                <ul class="space-y-2 text-sm text-gray-300 font-light">
+                    <li>• <strong class="text-white">Generasi muda (15-17 tahun)</strong> justru memiliki indeks literasi tertinggi (41.71%), namun aksesnya masih terbatas.</li>
+                    <li>• <strong class="text-white">Kesenjangan gender</strong> masih ada: literasi laki-laki (42.14%) lebih tinggi dari perempuan (34.21%).</li>
+                    <li>• <strong class="text-white">Kasus investasi bodeng</strong> mencapai ratusan triliun rupiah kerugian masyarakat per tahun.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 4: 4 Tingkatan Literasi -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">4</span>
+                Empat Tingkatan Literasi Finansial (OJK)
+            </h2>
+            <p class="text-gray-300 font-light mb-6">
+                OJK membagi masyarakat Indonesia ke dalam empat kelompok berdasarkan tingkat literasi keuangannya:
+            </p>
+            <div class="space-y-4">
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-red-500/20 flex items-center justify-center text-red-400 font-bold text-lg">!</div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="font-semibold text-white">Well Literate (Melek Keuangan)</h3>
+                                <span class="text-luxury-gold text-sm font-semibold">8.54%</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-light">Memiliki pengetahuan dan keyakinan, serta <strong class="text-luxury-goldLight">secara aktif menggunakan</strong> produk dan layanan keuangan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-luxury-gold/20 flex items-center justify-center text-luxury-gold font-bold text-lg">✓</div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="font-semibold text-white">Sufficient Literate (Cukup Literat)</h3>
+                                <span class="text-luxury-gold text-sm font-semibold">68.65%</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-light">Memiliki pengetahuan dan keyakinan, namun <strong class="text-luxury-goldLight">belum sepenuhnya memanfaatkan</strong> produk keuangan secara optimal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-orange-500/20 flex items-center justify-center text-orange-400 font-bold text-lg">~</div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="font-semibold text-white">Less Literate (Kurang Literat)</h3>
+                                <span class="text-luxury-gold text-sm font-semibold">20.60%</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-light">Pengetahuan dan keyakinan <strong class="text-luxury-goldLight">sangat minim</strong>, namun tetap menggunakan produk keuangan (sering kali karena terpaksa).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pillar-card p-6 rounded-xl">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-red-500/20 flex items-center justify-center text-red-400 font-bold text-lg">✗</div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="font-semibold text-white">Not Literate (Tidak Literat)</h3>
+                                <span class="text-luxury-gold text-sm font-semibold">2.21%</span>
+                            </div>
+                            <p class="text-sm text-gray-400 font-light"><strong class="text-luxury-goldLight">Tidak memiliki pengetahuan maupun keyakinan</strong> sama sekali tentang produk dan layanan keuangan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Tips untuk Remaja -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">5</span>
+                Langkah Awal: Membangun Kebiasaan Finansial Sehat Sejak Remaja
+            </h2>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="pillar-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">💰</span>
+                        <h3 class="font-semibold text-luxury-goldLight">Catat Setiap Pengeluaran</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Gunakan aplikasi pencatat keuangan atau buku sederhana. Sadari ke mana uang Anda pergi — ini langkah pertama kontrol finansial.</p>
+                </div>
+
+                <div class="pillar-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🎯</span>
+                        <h3 class="font-semibold text-luxury-goldLight">Buat Tujuan Keuangan</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Tetapkan target spesifik: "Menabung Rp500.000 untuk buku" lebih efektif daripada sekadar "ingin menabung".</p>
+                </div>
+
+                <div class="pillar-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">⏳</span>
+                        <h3 class="font-semibold text-luxury-goldLight">Terapkan Aturan 24 Jam</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Sebelum membeli barang non-esensial, tunggu 24 jam. Jika masih ingin setelahnya, pertimbangkan kembali — biasanya keinginan impulsif akan reda.</p>
+                </div>
+
+                <div class="pillar-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🏦</span>
+                        <h3 class="font-semibold text-luxury-goldLight">Mulai Menabung Dini</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Buka rekening tabungan atau gunakan celengan. Konsistensi kecil (Rp10.000/hari) lebih berharga daripada jumlah besar yang tidak rutin.</p>
+                </div>
+
+                <div class="pillar-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">📚</span>
+                        <h3 class="font-semibold text-luxury-goldLight">Bedakan Kebutuhan vs Keinginan</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Kebutuhan = makanan, transportasi, buku. Keinginan = jajan, game, fashion. Prioritaskan kebutuhan, sisihkan untuk keinginan dengan bijak.</p>
+                </div>
+
+                <div class="pillar-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🛡️</span>
+                        <h3 class="font-semibold text-luxury-goldLight">Hindari Utang Konsumtif</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Jangan terjebak PayLater untuk barang yang tidak menghasilkan pendapatan. Utang hanya boleh untuk hal produktif atau darurat.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Pengantar Pertemuan 16 -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury bg-gradient-to-br from-luxury-gold/20 to-luxury-900/50 border-luxury-gold/40">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-4 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold text-luxury-900 text-sm font-bold">→</span>
+                Menuju Pertemuan Selanjutnya
+            </h2>
+            <p class="text-gray-300 font-light leading-relaxed mb-4">
+                Setelah memahami <strong class="text-luxury-goldLight">konsep dasar</strong> dan <strong class="text-luxury-goldLight">mengapa literasi finansial penting</strong>, pada pertemuan berikutnya kita akan mendalami <strong class="text-luxury-goldLight">cakupan kemampuan literasi finansial</strong> secara lebih rinci — termasuk:
+            </p>
+            <ul class="space-y-2 ml-6 text-gray-300 font-light">
+                <li class="flex gap-3">
+                    <span class="text-luxury-gold font-bold">•</span>
+                    <span>Mengelola arus kas (cash flow) pribadi</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-luxury-gold font-bold">•</span>
+                    <span>Memahami risiko dan proteksi (asuransi)</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-luxury-gold font-bold">•</span>
+                    <span>Menabung dan berinvestasi secara cerdas</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-luxury-gold font-bold">•</span>
+                    <span>Merencanakan masa depan finansial yang mandiri</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Kesimpulan -->
+        <section class="text-center py-8">
+            <div class="inline-block border-l-4 border-luxury-gold pl-6 text-left max-w-3xl">
+                <p class="font-serif text-xl md:text-2xl italic text-luxury-goldLight mb-2">
+                    "Literasi finansial bukan tentang menjadi ahli ekonomi — ia adalah tentang memiliki kendali atas hidup Anda sendiri. Karena pada akhirnya, uang hanyalah alat; kebijaksanaanlah yang menentukan apakah alat itu membangun atau menghancurkan."
+                </p>
+                <p class="text-sm text-gray-400 font-medium">— Ilham Aziz, S.Pd</p>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8 border-t border-luxury-gold/20">
+            <a href="14.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg border border-luxury-gold/30 hover:bg-luxury-gold/10 transition-all duration-300 w-full sm:w-auto justify-center">
+                <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                <div class="text-left">
+                    <span class="block text-xs text-gray-400 uppercase tracking-wider">Sebelumnya</span>
+                    <span class="block text-sm font-semibold text-white">Pertemuan 14</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="px-6 py-3 rounded-lg bg-luxury-gold/10 text-luxury-gold border border-luxury-gold/30 hover:bg-luxury-gold hover:text-luxury-900 transition-all duration-300 text-sm font-semibold">
+                Daftar Materi
+            </a>
+
+            <a href="16.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg bg-luxury-gold text-luxury-900 hover:bg-luxury-goldLight transition-all duration-300 shadow-luxury w-full sm:w-auto justify-center">
+                <div class="text-right">
+                    <span class="block text-xs text-luxury-900/70 uppercase tracking-wider">Selanjutnya</span>
+                    <span class="block text-sm font-bold">Ujian Akhir Semester</span>
+                </div>
+                <svg class="w-5 h-5 text-luxury-900 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/20 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="font-serif text-2xl font-bold gold-gradient-text mb-4">IPS Kelas IX</h3>
+            <p class="text-gray-400 text-sm mb-6 max-w-md mx-auto">
+                Dikembangkan oleh <strong class="text-luxury-gold">Ilham Aziz, S.Pd</strong><br>
+                MTsN 10 Agam | ilhamaziz1959@gmail.com
+            </p>
+            <div class="border-t border-luxury-gold/10 pt-6">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2024 Hak Cipta Dilindungi. Materi ini ditujukan untuk keperluan pembelajaran.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

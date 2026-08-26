@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 14: Transaksi Ekonomi Era Digital | IPS Kelas IX</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display (Luxury) & Inter (Modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom Config for Luxury Theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                            gold: '#d4af37',
+                            goldLight: '#f3e5ab',
+                            cream: '#f8f5f2',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 40px -10px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .content-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        .content-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-2px);
+        }
+        .payment-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.3s ease;
+        }
+        .payment-card:hover {
+            border-color: rgba(212, 175, 55, 0.4);
+            background: rgba(15, 23, 42, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-luxury-900 text-luxury-cream antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-luxury-900/90 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-xl font-bold gold-gradient-text">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-4">
+                    <span class="text-sm text-gray-400">IPS Kelas IX Semester 1</span>
+                    <span class="h-4 w-px bg-luxury-gold/30"></span>
+                    <span class="text-sm font-semibold text-luxury-gold">Pertemuan 14</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 border border-luxury-gold/40 rounded-full bg-luxury-gold/10 backdrop-blur-sm">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase">Sub Materi: Transaksi Ekonomi Era Digital</span>
+        </div>
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            Revolusi <span class="gold-gradient-text">Transaksi Digital</span><br>
+            Perdagangan & Pembayaran Modern
+        </h1>
+        <p class="text-lg text-gray-400 max-w-3xl mx-auto font-light leading-relaxed">
+            Menelusuri transformasi aktivitas perdagangan dari pasar tradisional menuju ekosistem digital — serta mengenal berbagai sistem dan alat pembayaran modern yang mengubah cara kita bertransaksi setiap hari.
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 space-y-8">
+
+        <!-- Section 1: Transformasi Perdagangan -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">1</span>
+                Transformasi Aktivitas Perdagangan
+            </h2>
+            <div class="space-y-4 text-gray-300 font-light leading-relaxed">
+                <p>
+                    Teknologi digital telah merevolusi cara manusia berdagang. Jika dahulu transaksi hanya terjadi di <strong class="text-luxury-goldLight">pasar fisik</strong> dengan tatap muka langsung, kini perdagangan dapat dilakukan <strong class="text-luxury-goldLight">24 jam sehari, 7 hari seminggu</strong>, melintasi batas negara tanpa batasan geografis.
+                </p>
+                <p>
+                    Lahirnya <strong class="text-luxury-goldLight">E-Commerce</strong> (perdagangan elektronik) dan <strong class="text-luxury-goldLight">E-Business</strong> telah menciptakan ekosistem ekonomi baru yang menghubungkan produsen, distributor, dan konsumen dalam satu platform digital — mengubah wajah ekonomi global secara fundamental.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Dampak Teknologi terhadap Perdagangan -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">2</span>
+                Dampak Teknologi terhadap Aktivitas Perdagangan
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-lg font-semibold text-green-400 mb-4 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Dampak Positif
+                    </h3>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">+</span>
+                            <div>
+                                <strong class="text-white block text-sm">Jangkauan Pasar Global</strong>
+                                <span class="text-xs text-gray-400 font-light">UMKM dapat menjual produk ke seluruh Indonesia bahkan mancanegara.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">+</span>
+                            <div>
+                                <strong class="text-white block text-sm">Efisiensi Biaya & Waktu</strong>
+                                <span class="text-xs text-gray-400 font-light">Tidak perlu sewa toko fisik, transaksi lebih cepat dan akurat.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">+</span>
+                            <div>
+                                <strong class="text-white block text-sm">Kemudahan Perbandingan</strong>
+                                <span class="text-xs text-gray-400 font-light">Konsumen dapat membandingkan harga dan kualitas dari berbagai penjual.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-luxury-gold font-bold">+</span>
+                            <div>
+                                <strong class="text-white block text-sm">Penciptaan Lapangan Kerja Baru</strong>
+                                <span class="text-xs text-gray-400 font-light">Muncul profesi baru: admin online, kurir, content creator, digital marketer.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold text-red-400 mb-4 flex items-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                        Dampak Negatif
+                    </h3>
+                    <ul class="space-y-3">
+                        <li class="flex gap-3">
+                            <span class="text-red-400 font-bold">−</span>
+                            <div>
+                                <strong class="text-white block text-sm">Persaingan Tidak Sehat</strong>
+                                <span class="text-xs text-gray-400 font-light">Perang harga dan praktik dumping yang merugikan pedagang kecil.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-red-400 font-bold">−</span>
+                            <div>
+                                <strong class="text-white block text-sm">Ancaman Keamanan Siber</strong>
+                                <span class="text-xs text-gray-400 font-light">Risiko penipuan online, pencurian data, dan pembajakan akun.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-red-400 font-bold">−</span>
+                            <div>
+                                <strong class="text-white block text-sm">Matinya Usaha Tradisional</strong>
+                                <span class="text-xs text-gray-400 font-light">Pasar tradisional dan toko fisik kesulitan bersaing dengan e-commerce.</span>
+                            </div>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-red-400 font-bold">−</span>
+                            <div>
+                                <strong class="text-white block text-sm">Konsumtif & Impulsif</strong>
+                                <span class="text-xs text-gray-400 font-light">Kemudahan transaksi mendorong perilaku belanja berlebihan.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Model Bisnis E-Commerce -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">3</span>
+                Model Bisnis Perdagangan Digital
+            </h2>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🏪</span>
+                        <h3 class="font-semibold text-luxury-goldLight">B2B (Business to Business)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Transaksi antar perusahaan. Contoh: Alibaba.com, Ralali.com (grosir antar bisnis).</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🛍️</span>
+                        <h3 class="font-semibold text-luxury-goldLight">B2C (Business to Consumer)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Perusahaan menjual langsung ke konsumen. Contoh: Tokopedia, Shopee, Blibli.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🤝</span>
+                        <h3 class="font-semibold text-luxury-goldLight">C2C (Consumer to Consumer)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Transaksi antar konsumen melalui platform. Contoh: OLX, Facebook Marketplace, Carousell.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">📱</span>
+                        <h3 class="font-semibold text-luxury-goldLight">C2B (Consumer to Business)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Konsumen menawarkan produk/jasa ke bisnis. Contoh: freelancer di Fiverr, Upwork, Shutterstock.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl md:col-span-2">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="text-2xl">🏛️</span>
+                        <h3 class="font-semibold text-luxury-goldLight">B2G / G2C (Government)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Transaksi antara bisnis/pemerintah dengan masyarakat. Contoh: e-Katalog LKPP, LPSE, pajak online, layanan e-government.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Sistem Pembayaran Modern -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury bg-gradient-to-br from-luxury-gold/10 to-transparent">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">4</span>
+                Sistem Pembayaran Modern di Indonesia
+            </h2>
+            <p class="text-gray-300 font-light mb-6">
+                Bank Indonesia sebagai otoritas sistem pembayaran telah mengembangkan berbagai instrumen modern untuk mendukung transaksi nontunai yang aman dan efisien:
+            </p>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">QRIS (QR Code Indonesian Standard)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Standar kode QR nasional yang memungkinkan satu kode untuk semua aplikasi pembayaran — GoPay, OVO, DANA, ShopeePay, LinkAja, dan mobile banking.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">E-Wallet (Dompet Digital)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Aplikasi yang menyimpan saldo digital untuk transaksi cepat. Contoh: GoPay, OVO, DANA, ShopeePay, LinkAja.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Mobile & Internet Banking</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Layanan perbankan melalui smartphone dan web untuk transfer, pembayaran tagihan, dan investasi. Contoh: BCA Mobile, Livin' by Mandiri, BRImo.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Virtual Account (VA)</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Nomor rekening virtual unik untuk setiap transaksi — memudahkan verifikasi pembayaran otomatis di e-commerce dan tagihan.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">Kartu Kredit & Debit</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Kartu plastik dengan chip/NFC untuk pembayaran di merchant fisik dan online. Debit menggunakan saldo rekening, kredit menggunakan limit pinjaman.</p>
+                </div>
+
+                <div class="payment-card p-5 rounded-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="font-semibold text-luxury-goldLight">PayLater & BNPL</h3>
+                    </div>
+                    <p class="text-xs text-gray-400 font-light">Buy Now Pay Later — sistem cicilan tanpa kartu kredit. Contoh: GoPay Later, Kredivo, Akulaku. Perlu kehati-hatian agar tidak terjebak utang.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Evolusi Alat Pembayaran -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">5</span>
+                Evolusi Alat Pembayaran: Dari Barter hingga Digital
+            </h2>
+            <div class="space-y-4">
+                <div class="flex gap-4 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold font-bold">1</div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Era Barter</h4>
+                        <p class="text-sm text-gray-400 font-light">Pertukaran barang dengan barang langsung. Lemah karena butuh kecocokan kebutuhan ganda.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold font-bold">2</div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Era Uang Barang</h4>
+                        <p class="text-sm text-gray-400 font-light">Garam, kerang, emas, dan perak digunakan sebagai alat tukar universal.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold font-bold">3</div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Era Uang Kertas & Logam</h4>
+                        <p class="text-sm text-gray-400 font-light">Mata uang fiat yang dijamin negara — praktis, portabel, dan diterima luas.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold font-bold">4</div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Era Kartu Plastik</h4>
+                        <p class="text-sm text-gray-400 font-light">Kartu kredit (1950-an), ATM, dan kartu debit mengubah cara pembayaran tanpa membawa uang tunai.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-luxury-gold text-luxury-900 flex items-center justify-center font-bold">5</div>
+                    <div>
+                        <h4 class="font-semibold text-luxury-goldLight mb-1">Era Cashless & Digital (Sekarang)</h4>
+                        <p class="text-sm text-gray-400 font-light">QRIS, e-wallet, mobile banking, hingga cryptocurrency — transaksi tanpa sentuh uang fisik sama sekali.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Tips Aman Bertransaksi Digital -->
+        <section class="content-card rounded-2xl p-8 md:p-10 shadow-luxury">
+            <h2 class="font-serif text-2xl md:text-3xl font-semibold text-luxury-gold mb-6 flex items-center gap-3">
+                <span class="flex items-center justify-center w-8 h-8 rounded-full bg-luxury-gold/20 text-sm font-bold text-luxury-gold">6</span>
+                Tips Aman Bertransaksi Digital
+            </h2>
+            <ul class="space-y-4">
+                <li class="flex gap-4">
+                    <div class="flex-shrink-0 w-6 h-6 mt-1 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold text-xs font-bold">✓</div>
+                    <div>
+                        <h4 class="font-semibold text-white">Gunakan Platform Terpercaya</h4>
+                        <p class="text-sm text-gray-400 font-light">Pastikan marketplace atau aplikasi pembayaran memiliki reputasi baik dan terdaftar di Bank Indonesia/OJK.</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <div class="flex-shrink-0 w-6 h-6 mt-1 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold text-xs font-bold">✓</div>
+                    <div>
+                        <h4 class="font-semibold text-white">Jaga Kerahasiaan OTP & PIN</h4>
+                        <p class="text-sm text-gray-400 font-light">Jangan pernah membagikan kode OTP, PIN, atau password kepada siapa pun — termasuk pihak yang mengaku dari bank.</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <div class="flex-shrink-0 w-6 h-6 mt-1 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold text-xs font-bold">✓</div>
+                    <div>
+                        <h4 class="font-semibold text-white">Cek URL & Keamanan Website</h4>
+                        <p class="text-sm text-gray-400 font-light">Pastikan alamat website dimulai dengan <code class="text-luxury-goldLight bg-luxury-900 px-2 py-0.5 rounded">https://</code> dan bukan situs palsu (phishing).</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <div class="flex-shrink-0 w-6 h-6 mt-1 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold text-xs font-bold">✓</div>
+                    <div>
+                        <h4 class="font-semibold text-white">Simpan Bukti Transaksi</h4>
+                        <p class="text-sm text-gray-400 font-light">Screenshot atau simpan struk digital sebagai bukti jika terjadi sengketa atau komplain di kemudian hari.</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <div class="flex-shrink-0 w-6 h-6 mt-1 rounded-full bg-luxury-gold/20 flex items-center justify-center text-luxury-gold text-xs font-bold">✓</div>
+                    <div>
+                        <h4 class="font-semibold text-white">Hindari Wi-Fi Publik untuk Transaksi</h4>
+                        <p class="text-sm text-gray-400 font-light">Gunakan data seluler pribadi saat melakukan transaksi keuangan untuk menghindari penyadapan.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Kesimpulan -->
+        <section class="text-center py-8">
+            <div class="inline-block border-l-4 border-luxury-gold pl-6 text-left max-w-3xl">
+                <p class="font-serif text-xl md:text-2xl italic text-luxury-goldLight mb-2">
+                    "Era digital bukan sekadar tentang kecepatan transaksi — ia adalah tentang bagaimana kita membangun kepercayaan, keamanan, dan keberlanjutan ekonomi di tengah arus perubahan yang tak terbendung."
+                </p>
+                <p class="text-sm text-gray-400 font-medium">— Ilham Aziz, S.Pd</p>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-8 border-t border-luxury-gold/20">
+            <a href="13.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg border border-luxury-gold/30 hover:bg-luxury-gold/10 transition-all duration-300 w-full sm:w-auto justify-center">
+                <svg class="w-5 h-5 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                <div class="text-left">
+                    <span class="block text-xs text-gray-400 uppercase tracking-wider">Sebelumnya</span>
+                    <span class="block text-sm font-semibold text-white">Pertemuan 13</span>
+                </div>
+            </a>
+
+            <a href="index.html" class="px-6 py-3 rounded-lg bg-luxury-gold/10 text-luxury-gold border border-luxury-gold/30 hover:bg-luxury-gold hover:text-luxury-900 transition-all duration-300 text-sm font-semibold">
+                Daftar Materi
+            </a>
+
+            <a href="15.html" class="group flex items-center gap-3 px-6 py-3 rounded-lg bg-luxury-gold text-luxury-900 hover:bg-luxury-goldLight transition-all duration-300 shadow-luxury w-full sm:w-auto justify-center">
+                <div class="text-right">
+                    <span class="block text-xs text-luxury-900/70 uppercase tracking-wider">Selanjutnya</span>
+                    <span class="block text-sm font-bold">Pertemuan 15</span>
+                </div>
+                <svg class="w-5 h-5 text-luxury-900 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/20 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="font-serif text-2xl font-bold gold-gradient-text mb-4">IPS Kelas IX</h3>
+            <p class="text-gray-400 text-sm mb-6 max-w-md mx-auto">
+                Dikembangkan oleh <strong class="text-luxury-gold">Ilham Aziz, S.Pd</strong><br>
+                MTsN 10 Agam | ilhamaziz1959@gmail.com
+            </p>
+            <div class="border-t border-luxury-gold/10 pt-6">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2024 Hak Cipta Dilindungi. Materi ini ditujukan untuk keperluan pembelajaran.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
